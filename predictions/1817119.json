@@ -1,0 +1,21 @@
+{
+  "matchId": 1817119,
+  "game": "cs2",
+  "createdAt": "2026-11-29T08:07:37.614Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 129413,
+      "name": "Eternal Fire"
+    },
+    {
+      "id": 126439,
+      "name": "Lynn Vision"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
