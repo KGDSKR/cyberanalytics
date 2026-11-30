@@ -1,0 +1,21 @@
+{
+  "matchId": 1830407,
+  "game": "cs2",
+  "createdAt": "2026-11-30T08:56:02.441Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138660,
+      "name": "WRAITH PCIFIC"
+    },
+    {
+      "id": 137861,
+      "name": "STATE"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
