@@ -1,0 +1,21 @@
+{
+  "matchId": 1817125,
+  "game": "cs2",
+  "createdAt": "2026-11-30T08:07:57.246Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 134746,
+      "name": "FlyQuest"
+    },
+    {
+      "id": 129413,
+      "name": "Eternal Fire"
+    }
+  ],
+  "probs": [
+    35,
+    65
+  ]
+}
