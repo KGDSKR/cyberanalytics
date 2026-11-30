@@ -1,0 +1,21 @@
+{
+  "matchId": 1817124,
+  "game": "cs2",
+  "createdAt": "2026-11-30T08:08:59.031Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3209,
+      "name": "Astralis"
+    },
+    {
+      "id": 3272,
+      "name": "TheMongolz"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
