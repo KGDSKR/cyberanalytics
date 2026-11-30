@@ -1,0 +1,21 @@
+{
+  "matchId": 1829579,
+  "game": "cs2",
+  "createdAt": "2026-11-30T09:05:29.410Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139219,
+      "name": "KAMUI"
+    },
+    {
+      "id": 137581,
+      "name": "Young TigeRES"
+    }
+  ],
+  "probs": [
+    56,
+    44
+  ]
+}
