@@ -1,0 +1,21 @@
+{
+  "matchId": 1817122,
+  "game": "cs2",
+  "createdAt": "2026-11-30T08:04:30.151Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 139563,
+      "name": "THE ONE"
+    },
+    {
+      "id": 124522,
+      "name": "Nemiga"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
