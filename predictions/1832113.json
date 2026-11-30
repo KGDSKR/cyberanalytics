@@ -1,0 +1,21 @@
+{
+  "matchId": 1832113,
+  "game": "cs2",
+  "createdAt": "2026-11-30T08:21:30.930Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138899,
+      "name": "maybe"
+    },
+    {
+      "id": 129405,
+      "name": "SAW Youngsters"
+    }
+  ],
+  "probs": [
+    45,
+    55
+  ]
+}
