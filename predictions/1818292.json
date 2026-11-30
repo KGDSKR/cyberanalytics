@@ -1,0 +1,21 @@
+{
+  "matchId": 1818292,
+  "game": "cs2",
+  "createdAt": "2026-11-30T09:06:03.298Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 134320,
+      "name": "aimclub"
+    },
+    {
+      "id": 139443,
+      "name": "XMETA"
+    }
+  ],
+  "probs": [
+    54,
+    46
+  ]
+}
