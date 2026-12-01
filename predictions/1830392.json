@@ -1,0 +1,21 @@
+{
+  "matchId": 1830392,
+  "game": "cs2",
+  "createdAt": "2026-12-01T08:08:13.229Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 126779,
+      "name": "spray'n'pray"
+    },
+    {
+      "id": 139626,
+      "name": "ex-Copenhagen Wolves"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
