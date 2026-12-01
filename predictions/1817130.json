@@ -1,0 +1,21 @@
+{
+  "matchId": 1817130,
+  "game": "cs2",
+  "createdAt": "2026-12-01T08:04:57.252Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 126452,
+      "name": "100 Thieves"
+    },
+    {
+      "id": 134746,
+      "name": "FlyQuest"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
