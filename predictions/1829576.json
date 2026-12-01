@@ -1,0 +1,21 @@
+{
+  "matchId": 1829576,
+  "game": "cs2",
+  "createdAt": "2026-12-01T08:09:40.157Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139041,
+      "name": "Ryvex"
+    },
+    {
+      "id": 138899,
+      "name": "maybe"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
