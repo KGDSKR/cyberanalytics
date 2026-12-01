@@ -1,0 +1,21 @@
+{
+  "matchId": 1835004,
+  "game": "dota2",
+  "createdAt": "2026-12-01T09:18:48.852Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139600,
+      "name": "Red John"
+    },
+    {
+      "id": 139663,
+      "name": "Troll Division"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
