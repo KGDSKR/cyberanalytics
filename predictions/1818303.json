@@ -1,0 +1,21 @@
+{
+  "matchId": 1818303,
+  "game": "cs2",
+  "createdAt": "2026-12-02T19:15:40.023Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 133269,
+      "name": "Leo Team"
+    },
+    {
+      "id": 139491,
+      "name": "Lunacy Team"
+    }
+  ],
+  "probs": [
+    80,
+    20
+  ]
+}
