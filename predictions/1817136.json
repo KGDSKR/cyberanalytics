@@ -1,0 +1,21 @@
+{
+  "matchId": 1817136,
+  "game": "cs2",
+  "createdAt": "2026-12-02T09:16:07.505Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3455,
+      "name": "Vitality"
+    },
+    {
+      "id": 3210,
+      "name": "G2"
+    }
+  ],
+  "probs": [
+    44,
+    56
+  ]
+}
