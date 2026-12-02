@@ -1,0 +1,21 @@
+{
+  "matchId": 1849396,
+  "game": "cs2",
+  "createdAt": "2026-12-02T21:35:43.669Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139602,
+      "name": "TROPA DO MICHA"
+    },
+    {
+      "id": 138886,
+      "name": "BORRACHEIROS"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
