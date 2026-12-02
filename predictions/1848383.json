@@ -1,0 +1,21 @@
+{
+  "matchId": 1848383,
+  "game": "cs2",
+  "createdAt": "2026-12-02T20:15:47.482Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 138942,
+      "name": "Grêmio Esports"
+    },
+    {
+      "id": 130196,
+      "name": "MIBR fe"
+    }
+  ],
+  "probs": [
+    75,
+    25
+  ]
+}
