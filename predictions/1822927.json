@@ -1,0 +1,21 @@
+{
+  "matchId": 1822927,
+  "game": "cs2",
+  "createdAt": "2026-12-02T02:04:36.185Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 132366,
+      "name": "LAG Gaming"
+    },
+    {
+      "id": 138421,
+      "name": "EMPIRE"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
