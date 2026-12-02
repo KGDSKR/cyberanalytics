@@ -1,0 +1,21 @@
+{
+  "matchId": 1847850,
+  "game": "dota2",
+  "createdAt": "2026-12-02T18:05:14.765Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 1647,
+      "name": "Team Liquid"
+    },
+    {
+      "id": 139339,
+      "name": "CyberHero"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
