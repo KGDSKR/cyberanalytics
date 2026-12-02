@@ -1,0 +1,21 @@
+{
+  "matchId": 1817141,
+  "game": "cs2",
+  "createdAt": "2026-12-02T05:35:50.201Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 124523,
+      "name": "Spirit"
+    },
+    {
+      "id": 3209,
+      "name": "Astralis"
+    }
+  ],
+  "probs": [
+    37,
+    63
+  ]
+}
