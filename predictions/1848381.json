@@ -1,0 +1,21 @@
+{
+  "matchId": 1848381,
+  "game": "cs2",
+  "createdAt": "2026-12-02T00:03:35.954Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138939,
+      "name": "Rush"
+    },
+    {
+      "id": 139601,
+      "name": "DISFARÇADOS"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
