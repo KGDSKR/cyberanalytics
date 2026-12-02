@@ -1,0 +1,21 @@
+{
+  "matchId": 1818302,
+  "game": "cs2",
+  "createdAt": "2026-12-02T17:35:46.149Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 135126,
+      "name": "FORZE Reload"
+    },
+    {
+      "id": 138812,
+      "name": "Noir Verse"
+    }
+  ],
+  "probs": [
+    72,
+    28
+  ]
+}
