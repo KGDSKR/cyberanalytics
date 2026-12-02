@@ -1,0 +1,21 @@
+{
+  "matchId": 1817143,
+  "game": "cs2",
+  "createdAt": "2026-12-02T03:05:45.923Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 130564,
+      "name": "Team Falcons"
+    },
+    {
+      "id": 126452,
+      "name": "100 Thieves"
+    }
+  ],
+  "probs": [
+    18,
+    82
+  ]
+}
