@@ -1,0 +1,21 @@
+{
+  "matchId": 1849394,
+  "game": "cs2",
+  "createdAt": "2026-12-02T21:55:21.406Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139254,
+      "name": "Los Niños"
+    },
+    {
+      "id": 139695,
+      "name": "Ryvask"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
