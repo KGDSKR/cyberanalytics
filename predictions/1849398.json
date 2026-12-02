@@ -1,0 +1,21 @@
+{
+  "matchId": 1849398,
+  "game": "cs2",
+  "createdAt": "2026-12-02T21:35:11.872Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138276,
+      "name": "ALKA GAMING"
+    },
+    {
+      "id": 139099,
+      "name": "underw0rld"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
