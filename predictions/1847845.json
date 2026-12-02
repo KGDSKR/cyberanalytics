@@ -1,0 +1,21 @@
+{
+  "matchId": 1847845,
+  "game": "dota2",
+  "createdAt": "2026-12-02T15:25:56.071Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137588,
+      "name": "GamerLegion"
+    },
+    {
+      "id": 139671,
+      "name": "RISE"
+    }
+  ],
+  "probs": [
+    44,
+    56
+  ]
+}
