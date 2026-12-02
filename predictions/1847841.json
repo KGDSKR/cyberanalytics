@@ -1,0 +1,21 @@
+{
+  "matchId": 1847841,
+  "game": "dota2",
+  "createdAt": "2026-12-02T11:24:39.035Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139547,
+      "name": "DO KONCA"
+    },
+    {
+      "id": 139340,
+      "name": "LEGION"
+    }
+  ],
+  "probs": [
+    53,
+    47
+  ]
+}
