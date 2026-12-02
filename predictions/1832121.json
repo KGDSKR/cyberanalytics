@@ -1,0 +1,21 @@
+{
+  "matchId": 1832121,
+  "game": "cs2",
+  "createdAt": "2026-12-02T08:13:27.610Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135126,
+      "name": "FORZE Reload"
+    },
+    {
+      "id": 139491,
+      "name": "Lunacy Team"
+    }
+  ],
+  "probs": [
+    47,
+    53
+  ]
+}
