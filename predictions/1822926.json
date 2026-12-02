@@ -1,0 +1,21 @@
+{
+  "matchId": 1822926,
+  "game": "cs2",
+  "createdAt": "2026-12-02T01:44:32.955Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138716,
+      "name": "Iowa Stormboar"
+    },
+    {
+      "id": 129547,
+      "name": "Detonate"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
