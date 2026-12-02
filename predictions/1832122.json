@@ -1,0 +1,21 @@
+{
+  "matchId": 1832122,
+  "game": "cs2",
+  "createdAt": "2026-12-02T14:31:21.829Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 134188,
+      "name": "Johnny Speeds"
+    },
+    {
+      "id": 130794,
+      "name": "BakS eSports"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
