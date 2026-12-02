@@ -1,0 +1,21 @@
+{
+  "matchId": 1832123,
+  "game": "cs2",
+  "createdAt": "2026-12-02T17:15:52.361Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 138899,
+      "name": "maybe"
+    },
+    {
+      "id": 136560,
+      "name": "Phantom"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
