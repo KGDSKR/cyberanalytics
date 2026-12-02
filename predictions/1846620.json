@@ -1,0 +1,21 @@
+{
+  "matchId": 1846620,
+  "game": "cs2",
+  "createdAt": "2026-12-02T20:45:46.717Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 137707,
+      "name": "SINQU"
+    },
+    {
+      "id": 138875,
+      "name": "Al Ahli"
+    }
+  ],
+  "probs": [
+    85,
+    15
+  ]
+}
