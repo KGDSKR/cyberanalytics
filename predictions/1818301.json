@@ -1,0 +1,21 @@
+{
+  "matchId": 1818301,
+  "game": "cs2",
+  "createdAt": "2026-12-02T13:55:23.706Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 138975,
+      "name": "Butterfly"
+    },
+    {
+      "id": 139443,
+      "name": "XMETA"
+    }
+  ],
+  "probs": [
+    55,
+    45
+  ]
+}
