@@ -1,0 +1,21 @@
+{
+  "matchId": 1822909,
+  "game": "cs2",
+  "createdAt": "2026-12-02T02:05:19.864Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139158,
+      "name": "Without a Roof"
+    },
+    {
+      "id": 136318,
+      "name": "Marsborne"
+    }
+  ],
+  "probs": [
+    45,
+    55
+  ]
+}
