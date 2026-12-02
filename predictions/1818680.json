@@ -1,0 +1,21 @@
+{
+  "matchId": 1818680,
+  "game": "cs2",
+  "createdAt": "2026-12-02T15:26:21.866Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 3222,
+      "name": "Envy"
+    },
+    {
+      "id": 126699,
+      "name": "Nexus"
+    }
+  ],
+  "probs": [
+    52,
+    48
+  ]
+}
