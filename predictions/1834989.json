@@ -1,0 +1,21 @@
+{
+  "matchId": 1834989,
+  "game": "dota2",
+  "createdAt": "2026-12-02T08:56:46.965Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139489,
+      "name": "Team Allied"
+    },
+    {
+      "id": 138761,
+      "name": "4ikibamboni"
+    }
+  ],
+  "probs": [
+    45,
+    55
+  ]
+}
