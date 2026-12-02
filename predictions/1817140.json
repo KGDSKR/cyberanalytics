@@ -1,0 +1,21 @@
+{
+  "matchId": 1817140,
+  "game": "cs2",
+  "createdAt": "2026-12-02T03:15:45.619Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 133458,
+      "name": "BetBoom Team"
+    },
+    {
+      "id": 124522,
+      "name": "Nemiga"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
