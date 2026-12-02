@@ -1,0 +1,21 @@
+{
+  "matchId": 1847840,
+  "game": "dota2",
+  "createdAt": "2026-12-02T11:25:48.597Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 128329,
+      "name": "Xtreme Gaming"
+    },
+    {
+      "id": 136650,
+      "name": "Team Nemesis"
+    }
+  ],
+  "probs": [
+    73,
+    27
+  ]
+}
