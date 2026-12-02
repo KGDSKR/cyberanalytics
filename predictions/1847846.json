@@ -1,0 +1,21 @@
+{
+  "matchId": 1847846,
+  "game": "dota2",
+  "createdAt": "2026-12-02T16:26:05.552Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 1669,
+      "name": "Team Spirit"
+    },
+    {
+      "id": 137417,
+      "name": "Inner Circle x Insanity"
+    }
+  ],
+  "probs": [
+    78,
+    22
+  ]
+}
