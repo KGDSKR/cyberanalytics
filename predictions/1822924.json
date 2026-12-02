@@ -1,0 +1,21 @@
+{
+  "matchId": 1822924,
+  "game": "cs2",
+  "createdAt": "2026-12-02T02:55:36.773Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138652,
+      "name": "Overtake Sector"
+    },
+    {
+      "id": 139618,
+      "name": "Milk"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
