@@ -1,0 +1,21 @@
+{
+  "matchId": 1847842,
+  "game": "dota2",
+  "createdAt": "2026-12-02T11:25:14.594Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 1657,
+      "name": "LGD Gaming"
+    },
+    {
+      "id": 138494,
+      "name": "Team Resilience"
+    }
+  ],
+  "probs": [
+    54,
+    46
+  ]
+}
