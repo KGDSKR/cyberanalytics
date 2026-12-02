@@ -1,0 +1,21 @@
+{
+  "matchId": 1817142,
+  "game": "cs2",
+  "createdAt": "2026-12-02T08:16:37.637Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 133708,
+      "name": "Legacy"
+    },
+    {
+      "id": 3216,
+      "name": "Natus Vincere"
+    }
+  ],
+  "probs": [
+    24,
+    76
+  ]
+}
