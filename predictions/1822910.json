@@ -1,0 +1,21 @@
+{
+  "matchId": 1822910,
+  "game": "cs2",
+  "createdAt": "2026-12-02T02:06:22.505Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3431,
+      "name": "Swole Patrol"
+    },
+    {
+      "id": 133997,
+      "name": "regain"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
