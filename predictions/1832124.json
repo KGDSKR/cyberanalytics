@@ -1,0 +1,21 @@
+{
+  "matchId": 1832124,
+  "game": "cs2",
+  "createdAt": "2026-12-02T17:45:48.053Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138975,
+      "name": "Butterfly"
+    },
+    {
+      "id": 129160,
+      "name": "MOUZ NXT"
+    }
+  ],
+  "probs": [
+    29,
+    71
+  ]
+}
