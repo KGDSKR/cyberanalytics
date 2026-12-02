@@ -1,0 +1,21 @@
+{
+  "matchId": 1817137,
+  "game": "cs2",
+  "createdAt": "2026-12-02T05:55:46.546Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3240,
+      "name": "MOUZ"
+    },
+    {
+      "id": 136955,
+      "name": "FUT Esports"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
