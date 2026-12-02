@@ -1,0 +1,21 @@
+{
+  "matchId": 1829566,
+  "game": "cs2",
+  "createdAt": "2026-12-02T08:15:25.550Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137444,
+      "name": "Spirit Academy Green"
+    },
+    {
+      "id": 139097,
+      "name": "Revise"
+    }
+  ],
+  "probs": [
+    66,
+    34
+  ]
+}
