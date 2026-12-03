@@ -1,0 +1,21 @@
+{
+  "matchId": 1817150,
+  "game": "cs2",
+  "createdAt": "2026-12-03T13:06:05.666Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 124530,
+      "name": "FURIA"
+    },
+    {
+      "id": 3216,
+      "name": "Natus Vincere"
+    }
+  ],
+  "probs": [
+    15,
+    85
+  ]
+}
