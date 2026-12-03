@@ -1,0 +1,21 @@
+{
+  "matchId": 1850617,
+  "game": "cs2",
+  "createdAt": "2026-12-03T08:06:59.812Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139013,
+      "name": "Teletubisie"
+    },
+    {
+      "id": 137861,
+      "name": "STATE"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
