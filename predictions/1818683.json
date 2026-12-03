@@ -1,0 +1,21 @@
+{
+  "matchId": 1818683,
+  "game": "cs2",
+  "createdAt": "2026-12-03T13:05:24.411Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 3249,
+      "name": "BIG"
+    },
+    {
+      "id": 131189,
+      "name": "EYEBALLERS"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
