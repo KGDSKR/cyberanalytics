@@ -1,0 +1,21 @@
+{
+  "matchId": 1847878,
+  "game": "dota2",
+  "createdAt": "2026-12-03T12:16:11.344Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 128329,
+      "name": "Xtreme Gaming"
+    },
+    {
+      "id": 137417,
+      "name": "Inner Circle x Insanity"
+    }
+  ],
+  "probs": [
+    90,
+    10
+  ]
+}
