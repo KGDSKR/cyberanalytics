@@ -1,0 +1,21 @@
+{
+  "matchId": 1848719,
+  "game": "cs2",
+  "createdAt": "2026-12-03T17:57:39.733Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135321,
+      "name": "G2 Ares"
+    },
+    {
+      "id": 139703,
+      "name": "VELQOR"
+    }
+  ],
+  "probs": [
+    75,
+    25
+  ]
+}
