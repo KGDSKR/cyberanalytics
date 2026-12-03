@@ -1,0 +1,21 @@
+{
+  "matchId": 1832126,
+  "game": "cs2",
+  "createdAt": "2026-12-03T13:16:10.557Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 130794,
+      "name": "BakS eSports"
+    },
+    {
+      "id": 136516,
+      "name": "BASEMENT BOYS"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
