@@ -1,0 +1,21 @@
+{
+  "matchId": 1817145,
+  "game": "cs2",
+  "createdAt": "2026-12-03T11:05:22.305Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 3455,
+      "name": "Vitality"
+    },
+    {
+      "id": 3209,
+      "name": "Astralis"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
