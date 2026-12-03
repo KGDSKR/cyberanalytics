@@ -1,0 +1,21 @@
+{
+  "matchId": 1818685,
+  "game": "cs2",
+  "createdAt": "2026-12-03T14:26:18.307Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 3249,
+      "name": "BIG"
+    },
+    {
+      "id": 125847,
+      "name": "GamerLegion"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
