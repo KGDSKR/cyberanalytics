@@ -1,0 +1,21 @@
+{
+  "matchId": 1832125,
+  "game": "cs2",
+  "createdAt": "2026-12-03T08:12:33.701Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135126,
+      "name": "FORZE Reload"
+    },
+    {
+      "id": 129160,
+      "name": "MOUZ NXT"
+    }
+  ],
+  "probs": [
+    36,
+    64
+  ]
+}
