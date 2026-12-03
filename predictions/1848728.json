@@ -1,0 +1,21 @@
+{
+  "matchId": 1848728,
+  "game": "cs2",
+  "createdAt": "2026-12-03T17:55:43.177Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139529,
+      "name": "Balkan Outlaws"
+    },
+    {
+      "id": 139200,
+      "name": "Nice Try"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
