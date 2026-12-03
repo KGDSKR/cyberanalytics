@@ -1,0 +1,21 @@
+{
+  "matchId": 1848550,
+  "game": "cs2",
+  "createdAt": "2026-12-03T10:36:26.485Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139697,
+      "name": "Zylic Gaming"
+    },
+    {
+      "id": 137138,
+      "name": "Animus Victoria"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
