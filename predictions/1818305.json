@@ -1,0 +1,21 @@
+{
+  "matchId": 1818305,
+  "game": "cs2",
+  "createdAt": "2026-12-03T14:15:24.197Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 139491,
+      "name": "Lunacy Team"
+    },
+    {
+      "id": 138146,
+      "name": "Drama eSports"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
