@@ -1,0 +1,21 @@
+{
+  "matchId": 1817155,
+  "game": "cs2",
+  "createdAt": "2026-12-03T08:05:20.746Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 136955,
+      "name": "FUT Esports"
+    },
+    {
+      "id": 3210,
+      "name": "G2"
+    }
+  ],
+  "probs": [
+    83,
+    17
+  ]
+}
