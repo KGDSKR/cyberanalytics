@@ -1,0 +1,21 @@
+{
+  "matchId": 1847884,
+  "game": "dota2",
+  "createdAt": "2026-12-03T18:06:19.029Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139517,
+      "name": "Froglings"
+    },
+    {
+      "id": 1931,
+      "name": "Yellow Submarine"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
