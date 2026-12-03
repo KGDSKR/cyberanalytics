@@ -1,0 +1,21 @@
+{
+  "matchId": 1847887,
+  "game": "dota2",
+  "createdAt": "2026-12-03T18:05:34.400Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139340,
+      "name": "LEGION"
+    },
+    {
+      "id": 136140,
+      "name": "Team Tidebound"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
