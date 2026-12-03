@@ -1,0 +1,21 @@
+{
+  "matchId": 1848709,
+  "game": "cs2",
+  "createdAt": "2026-12-03T18:15:58.496Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 129405,
+      "name": "SAW Youngsters"
+    },
+    {
+      "id": 138660,
+      "name": "WRAITH PCIFIC"
+    }
+  ],
+  "probs": [
+    36,
+    64
+  ]
+}
