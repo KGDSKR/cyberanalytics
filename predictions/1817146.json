@@ -1,0 +1,21 @@
+{
+  "matchId": 1817146,
+  "game": "cs2",
+  "createdAt": "2026-12-03T07:03:50.828Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 133458,
+      "name": "BetBoom Team"
+    },
+    {
+      "id": 133708,
+      "name": "Legacy"
+    }
+  ],
+  "probs": [
+    46,
+    54
+  ]
+}
