@@ -1,0 +1,21 @@
+{
+  "matchId": 1848622,
+  "game": "cs2",
+  "createdAt": "2026-12-03T15:56:32.412Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 139701,
+      "name": "bLight NV"
+    },
+    {
+      "id": 138151,
+      "name": "NEXVOID"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
