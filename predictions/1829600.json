@@ -1,0 +1,21 @@
+{
+  "matchId": 1829600,
+  "game": "cs2",
+  "createdAt": "2026-12-03T14:15:56.033Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 135981,
+      "name": "Donstu Esports"
+    },
+    {
+      "id": 139041,
+      "name": "Ryvex"
+    }
+  ],
+  "probs": [
+    82,
+    18
+  ]
+}
