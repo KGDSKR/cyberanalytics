@@ -1,0 +1,21 @@
+{
+  "matchId": 1847876,
+  "game": "dota2",
+  "createdAt": "2026-12-03T11:36:12.063Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 1669,
+      "name": "Team Spirit"
+    },
+    {
+      "id": 136650,
+      "name": "Team Nemesis"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
