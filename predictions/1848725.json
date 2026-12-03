@@ -1,0 +1,21 @@
+{
+  "matchId": 1848725,
+  "game": "cs2",
+  "createdAt": "2026-12-03T16:07:20.614Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 137546,
+      "name": "Acend"
+    },
+    {
+      "id": 139529,
+      "name": "Balkan Outlaws"
+    }
+  ],
+  "probs": [
+    82,
+    18
+  ]
+}
