@@ -1,0 +1,21 @@
+{
+  "matchId": 1848706,
+  "game": "cs2",
+  "createdAt": "2026-12-03T15:06:39.865Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 137739,
+      "name": "magic"
+    },
+    {
+      "id": 129405,
+      "name": "SAW Youngsters"
+    }
+  ],
+  "probs": [
+    81,
+    19
+  ]
+}
