@@ -1,0 +1,21 @@
+{
+  "matchId": 1817147,
+  "game": "cs2",
+  "createdAt": "2026-12-03T14:25:31.394Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 131505,
+      "name": "Aurora Gaming"
+    },
+    {
+      "id": 3218,
+      "name": "NIP"
+    }
+  ],
+  "probs": [
+    39,
+    61
+  ]
+}
