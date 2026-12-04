@@ -1,0 +1,21 @@
+{
+  "matchId": 1848553,
+  "game": "cs2",
+  "createdAt": "2026-12-04T11:36:12.963Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 127114,
+      "name": "Rooster"
+    },
+    {
+      "id": 139189,
+      "name": "Staqued"
+    }
+  ],
+  "probs": [
+    88,
+    12
+  ]
+}
