@@ -1,0 +1,21 @@
+{
+  "matchId": 1848667,
+  "game": "cs2",
+  "createdAt": "2026-12-04T01:33:27.762Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138415,
+      "name": "Club 333"
+    },
+    {
+      "id": 139158,
+      "name": "Without a Roof"
+    }
+  ],
+  "probs": [
+    43,
+    57
+  ]
+}
