@@ -1,0 +1,21 @@
+{
+  "matchId": 1818693,
+  "game": "cs2",
+  "createdAt": "2026-12-04T09:18:04.273Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 3217,
+      "name": "fnatic"
+    },
+    {
+      "id": 127365,
+      "name": "Sangal"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
