@@ -1,0 +1,21 @@
+{
+  "matchId": 1846670,
+  "game": "cs2",
+  "createdAt": "2026-12-04T17:45:55.247Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 138835,
+      "name": "LEO"
+    },
+    {
+      "id": 138689,
+      "name": "Xept"
+    }
+  ],
+  "probs": [
+    22,
+    78
+  ]
+}
