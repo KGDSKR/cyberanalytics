@@ -1,0 +1,21 @@
+{
+  "matchId": 1848626,
+  "game": "cs2",
+  "createdAt": "2026-12-04T14:26:41.354Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137763,
+      "name": "Morningstar"
+    },
+    {
+      "id": 138151,
+      "name": "NEXVOID"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
