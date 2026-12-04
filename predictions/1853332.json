@@ -1,0 +1,21 @@
+{
+  "matchId": 1853332,
+  "game": "cs2",
+  "createdAt": "2026-12-04T17:46:31.876Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139696,
+      "name": "ulotota"
+    },
+    {
+      "id": 138276,
+      "name": "ALKA GAMING"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
