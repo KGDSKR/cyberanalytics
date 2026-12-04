@@ -1,0 +1,21 @@
+{
+  "matchId": 1846662,
+  "game": "cs2",
+  "createdAt": "2026-12-04T15:16:08.002Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 129494,
+      "name": "Kappa Bar"
+    },
+    {
+      "id": 139693,
+      "name": "Crown City Esport"
+    }
+  ],
+  "probs": [
+    78,
+    22
+  ]
+}
