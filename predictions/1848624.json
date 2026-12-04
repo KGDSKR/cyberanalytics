@@ -1,0 +1,21 @@
+{
+  "matchId": 1848624,
+  "game": "cs2",
+  "createdAt": "2026-12-04T14:16:16.078Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137155,
+      "name": "Kaleido Gaming"
+    },
+    {
+      "id": 133900,
+      "name": "The Huns Esports"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
