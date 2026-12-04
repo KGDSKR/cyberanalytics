@@ -1,0 +1,21 @@
+{
+  "matchId": 1846669,
+  "game": "cs2",
+  "createdAt": "2026-12-04T17:36:53.335Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 139693,
+      "name": "Crown City Esport"
+    },
+    {
+      "id": 126417,
+      "name": "Lilmix"
+    }
+  ],
+  "probs": [
+    10,
+    90
+  ]
+}
