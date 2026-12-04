@@ -1,0 +1,21 @@
+{
+  "matchId": 1848594,
+  "game": "cs2",
+  "createdAt": "2026-12-04T22:04:09.244Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 129352,
+      "name": "BTH"
+    },
+    {
+      "id": 139518,
+      "name": "Axorfy Gaming"
+    }
+  ],
+  "probs": [
+    25,
+    75
+  ]
+}
