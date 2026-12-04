@@ -1,0 +1,21 @@
+{
+  "matchId": 1847888,
+  "game": "dota2",
+  "createdAt": "2026-12-04T11:56:04.138Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 136531,
+      "name": "Team Lynx"
+    },
+    {
+      "id": 138842,
+      "name": "HULIGANI"
+    }
+  ],
+  "probs": [
+    0,
+    100
+  ]
+}
