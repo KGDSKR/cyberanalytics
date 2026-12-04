@@ -1,0 +1,21 @@
+{
+  "matchId": 1817157,
+  "game": "cs2",
+  "createdAt": "2026-12-04T12:45:52.982Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 136955,
+      "name": "FUT Esports"
+    },
+    {
+      "id": 124523,
+      "name": "Spirit"
+    }
+  ],
+  "probs": [
+    85,
+    15
+  ]
+}
