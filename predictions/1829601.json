@@ -1,0 +1,21 @@
+{
+  "matchId": 1829601,
+  "game": "cs2",
+  "createdAt": "2026-12-04T09:19:09.619Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139332,
+      "name": "GLITCH"
+    },
+    {
+      "id": 127911,
+      "name": "MASONIC"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
