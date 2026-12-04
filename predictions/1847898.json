@@ -1,0 +1,21 @@
+{
+  "matchId": 1847898,
+  "game": "dota2",
+  "createdAt": "2026-12-04T18:05:52.283Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 136140,
+      "name": "Team Tidebound"
+    },
+    {
+      "id": 139517,
+      "name": "Froglings"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
