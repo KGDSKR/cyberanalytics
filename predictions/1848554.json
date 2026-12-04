@@ -1,0 +1,21 @@
+{
+  "matchId": 1848554,
+  "game": "cs2",
+  "createdAt": "2026-12-04T11:45:38.721Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 133497,
+      "name": "KZG"
+    },
+    {
+      "id": 125873,
+      "name": "Ground Zero"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
