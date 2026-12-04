@@ -1,0 +1,21 @@
+{
+  "matchId": 1818314,
+  "game": "cs2",
+  "createdAt": "2026-12-04T16:56:38.577Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 133063,
+      "name": "UNiTY esports"
+    },
+    {
+      "id": 128766,
+      "name": "Spirit Academy"
+    }
+  ],
+  "probs": [
+    56,
+    44
+  ]
+}
