@@ -1,0 +1,21 @@
+{
+  "matchId": 1817163,
+  "game": "cs2",
+  "createdAt": "2026-12-04T11:06:58.719Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 3209,
+      "name": "Astralis"
+    },
+    {
+      "id": 139564,
+      "name": "BB Team"
+    }
+  ],
+  "probs": [
+    52,
+    48
+  ]
+}
