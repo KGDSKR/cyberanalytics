@@ -1,0 +1,21 @@
+{
+  "matchId": 1847896,
+  "game": "dota2",
+  "createdAt": "2026-12-04T18:15:48.493Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137417,
+      "name": "Inner Circle x Insanity"
+    },
+    {
+      "id": 138494,
+      "name": "Team Resilience"
+    }
+  ],
+  "probs": [
+    27,
+    73
+  ]
+}
