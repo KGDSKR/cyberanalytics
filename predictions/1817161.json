@@ -1,0 +1,21 @@
+{
+  "matchId": 1817161,
+  "game": "cs2",
+  "createdAt": "2026-12-04T08:04:43.378Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 130564,
+      "name": "Team Falcons"
+    },
+    {
+      "id": 3218,
+      "name": "NIP"
+    }
+  ],
+  "probs": [
+    37,
+    63
+  ]
+}
