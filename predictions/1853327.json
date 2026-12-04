@@ -1,0 +1,21 @@
+{
+  "matchId": 1853327,
+  "game": "cs2",
+  "createdAt": "2026-12-04T16:58:01.156Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 138942,
+      "name": "Grêmio Esports"
+    },
+    {
+      "id": 138886,
+      "name": "BORRACHEIROS"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
