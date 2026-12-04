@@ -1,0 +1,21 @@
+{
+  "matchId": 1848715,
+  "game": "cs2",
+  "createdAt": "2026-12-04T14:15:04.341Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139320,
+      "name": "PRIVATE"
+    },
+    {
+      "id": 129160,
+      "name": "MOUZ NXT"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
