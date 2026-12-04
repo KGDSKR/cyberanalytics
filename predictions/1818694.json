@@ -1,0 +1,21 @@
+{
+  "matchId": 1818694,
+  "game": "cs2",
+  "createdAt": "2026-12-04T13:15:54.471Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 3249,
+      "name": "BIG"
+    },
+    {
+      "id": 126699,
+      "name": "Nexus"
+    }
+  ],
+  "probs": [
+    70,
+    30
+  ]
+}
