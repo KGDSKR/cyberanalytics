@@ -1,0 +1,21 @@
+{
+  "matchId": 1817164,
+  "game": "cs2",
+  "createdAt": "2026-12-04T14:05:40.033Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 131505,
+      "name": "Aurora Gaming"
+    },
+    {
+      "id": 126452,
+      "name": "100 Thieves"
+    }
+  ],
+  "probs": [
+    55,
+    45
+  ]
+}
