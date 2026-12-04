@@ -1,0 +1,21 @@
+{
+  "matchId": 1848630,
+  "game": "cs2",
+  "createdAt": "2026-12-04T16:24:51.213Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 127695,
+      "name": "Xi'anTaiChangGui"
+    },
+    {
+      "id": 139700,
+      "name": "YOTA"
+    }
+  ],
+  "probs": [
+    52,
+    48
+  ]
+}
