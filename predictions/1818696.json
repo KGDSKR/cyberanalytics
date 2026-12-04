@@ -1,0 +1,21 @@
+{
+  "matchId": 1818696,
+  "game": "cs2",
+  "createdAt": "2026-12-04T18:26:29.995Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 129381,
+      "name": "B8"
+    },
+    {
+      "id": 135381,
+      "name": "Apogee Esports"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
