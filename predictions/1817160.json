@@ -1,0 +1,21 @@
+{
+  "matchId": 1817160,
+  "game": "cs2",
+  "createdAt": "2026-12-04T08:03:59.628Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 3216,
+      "name": "Natus Vincere"
+    },
+    {
+      "id": 3455,
+      "name": "Vitality"
+    }
+  ],
+  "probs": [
+    54,
+    46
+  ]
+}
