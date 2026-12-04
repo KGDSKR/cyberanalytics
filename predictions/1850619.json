@@ -1,0 +1,21 @@
+{
+  "matchId": 1850619,
+  "game": "cs2",
+  "createdAt": "2026-12-04T08:05:23.613Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135474,
+      "name": "Fire Flux Esports"
+    },
+    {
+      "id": 138281,
+      "name": "Passion Academy"
+    }
+  ],
+  "probs": [
+    54,
+    46
+  ]
+}
