@@ -1,0 +1,21 @@
+{
+  "matchId": 1848632,
+  "game": "cs2",
+  "createdAt": "2026-12-04T15:26:29.990Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 135436,
+      "name": "Revenge"
+    },
+    {
+      "id": 139701,
+      "name": "bLight NV"
+    }
+  ],
+  "probs": [
+    35,
+    65
+  ]
+}
