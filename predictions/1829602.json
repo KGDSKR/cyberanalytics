@@ -1,0 +1,21 @@
+{
+  "matchId": 1829602,
+  "game": "cs2",
+  "createdAt": "2026-12-04T13:46:05.558Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 131984,
+      "name": "ABT Esports"
+    },
+    {
+      "id": 137444,
+      "name": "Spirit Academy Green"
+    }
+  ],
+  "probs": [
+    15,
+    85
+  ]
+}
