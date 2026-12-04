@@ -1,0 +1,21 @@
+{
+  "matchId": 1832129,
+  "game": "cs2",
+  "createdAt": "2026-12-04T09:48:38.354Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 136560,
+      "name": "Phantom"
+    },
+    {
+      "id": 135981,
+      "name": "Donstu Esports"
+    }
+  ],
+  "probs": [
+    56,
+    44
+  ]
+}
