@@ -1,0 +1,21 @@
+{
+  "matchId": 1848631,
+  "game": "cs2",
+  "createdAt": "2026-12-04T14:15:39.273Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139430,
+      "name": "Wept Xyloid Melancholy"
+    },
+    {
+      "id": 137344,
+      "name": "Legion"
+    }
+  ],
+  "probs": [
+    44,
+    56
+  ]
+}
