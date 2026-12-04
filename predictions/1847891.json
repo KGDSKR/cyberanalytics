@@ -1,0 +1,21 @@
+{
+  "matchId": 1847891,
+  "game": "dota2",
+  "createdAt": "2026-12-04T11:46:15.868Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139671,
+      "name": "RISE"
+    },
+    {
+      "id": 133882,
+      "name": "Aurora"
+    }
+  ],
+  "probs": [
+    44,
+    56
+  ]
+}
