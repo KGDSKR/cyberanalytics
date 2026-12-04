@@ -1,0 +1,21 @@
+{
+  "matchId": 1848666,
+  "game": "cs2",
+  "createdAt": "2026-12-04T01:04:19.030Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139345,
+      "name": "Desi Boyz"
+    },
+    {
+      "id": 138421,
+      "name": "EMPIRE"
+    }
+  ],
+  "probs": [
+    43,
+    57
+  ]
+}
