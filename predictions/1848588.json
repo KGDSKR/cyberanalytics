@@ -1,0 +1,21 @@
+{
+  "matchId": 1848588,
+  "game": "cs2",
+  "createdAt": "2026-12-05T01:13:32.880Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 134355,
+      "name": "Galorys"
+    },
+    {
+      "id": 125751,
+      "name": "paiN"
+    }
+  ],
+  "probs": [
+    54,
+    46
+  ]
+}
