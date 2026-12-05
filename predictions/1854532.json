@@ -1,0 +1,21 @@
+{
+  "matchId": 1854532,
+  "game": "cs2",
+  "createdAt": "2026-12-05T13:05:56.149Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 139491,
+      "name": "Lunacy Team"
+    },
+    {
+      "id": 139580,
+      "name": "Tulpar"
+    }
+  ],
+  "probs": [
+    18,
+    82
+  ]
+}
