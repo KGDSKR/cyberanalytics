@@ -1,0 +1,21 @@
+{
+  "matchId": 1818699,
+  "game": "cs2",
+  "createdAt": "2026-12-05T18:15:57.338Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 3249,
+      "name": "BIG"
+    },
+    {
+      "id": 126738,
+      "name": "SAW"
+    }
+  ],
+  "probs": [
+    37,
+    63
+  ]
+}
