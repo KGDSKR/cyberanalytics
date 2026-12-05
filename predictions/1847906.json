@@ -1,0 +1,21 @@
+{
+  "matchId": 1847906,
+  "game": "dota2",
+  "createdAt": "2026-12-05T15:56:00.364Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 138494,
+      "name": "Team Resilience"
+    },
+    {
+      "id": 136531,
+      "name": "Team Lynx"
+    }
+  ],
+  "probs": [
+    73,
+    27
+  ]
+}
