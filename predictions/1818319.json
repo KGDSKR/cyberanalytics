@@ -1,0 +1,21 @@
+{
+  "matchId": 1818319,
+  "game": "cs2",
+  "createdAt": "2026-12-05T18:15:25.070Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 127976,
+      "name": "Infinite"
+    },
+    {
+      "id": 138812,
+      "name": "Noir Verse"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
