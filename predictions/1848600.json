@@ -1,0 +1,21 @@
+{
+  "matchId": 1848600,
+  "game": "cs2",
+  "createdAt": "2026-12-05T21:25:47.297Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 128378,
+      "name": "Procyon Gaming"
+    },
+    {
+      "id": 139098,
+      "name": "Low Cortisol"
+    }
+  ],
+  "probs": [
+    61,
+    39
+  ]
+}
