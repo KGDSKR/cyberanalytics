@@ -1,0 +1,21 @@
+{
+  "matchId": 1832137,
+  "game": "cs2",
+  "createdAt": "2026-12-05T16:35:21.410Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 136516,
+      "name": "BASEMENT BOYS"
+    },
+    {
+      "id": 139685,
+      "name": "Spectre Esports"
+    }
+  ],
+  "probs": [
+    18,
+    82
+  ]
+}
