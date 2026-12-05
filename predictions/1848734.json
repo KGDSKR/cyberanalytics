@@ -1,0 +1,21 @@
+{
+  "matchId": 1848734,
+  "game": "cs2",
+  "createdAt": "2026-12-05T15:25:55.131Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 137739,
+      "name": "magic"
+    },
+    {
+      "id": 139320,
+      "name": "PRIVATE"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
