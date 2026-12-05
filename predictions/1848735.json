@@ -1,0 +1,21 @@
+{
+  "matchId": 1848735,
+  "game": "cs2",
+  "createdAt": "2026-12-05T14:05:58.286Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 134188,
+      "name": "Johnny Speeds"
+    },
+    {
+      "id": 138101,
+      "name": "Inner Circle Academy"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
