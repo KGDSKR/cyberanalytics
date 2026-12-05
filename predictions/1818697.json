@@ -1,0 +1,21 @@
+{
+  "matchId": 1818697,
+  "game": "cs2",
+  "createdAt": "2026-12-05T12:35:56.066Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 3217,
+      "name": "fnatic"
+    },
+    {
+      "id": 3249,
+      "name": "BIG"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
