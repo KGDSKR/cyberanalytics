@@ -1,0 +1,21 @@
+{
+  "matchId": 1846672,
+  "game": "cs2",
+  "createdAt": "2026-12-05T08:18:18.743Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138689,
+      "name": "Xept"
+    },
+    {
+      "id": 137555,
+      "name": "Minkens finest"
+    }
+  ],
+  "probs": [
+    53,
+    47
+  ]
+}
