@@ -1,0 +1,21 @@
+{
+  "matchId": 1848737,
+  "game": "cs2",
+  "createdAt": "2026-12-05T17:06:00.491Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139320,
+      "name": "PRIVATE"
+    },
+    {
+      "id": 134188,
+      "name": "Johnny Speeds"
+    }
+  ],
+  "probs": [
+    36,
+    64
+  ]
+}
