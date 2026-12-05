@@ -1,0 +1,21 @@
+{
+  "matchId": 1848558,
+  "game": "cs2",
+  "createdAt": "2026-12-05T11:06:03.220Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137138,
+      "name": "Animus Victoria"
+    },
+    {
+      "id": 133497,
+      "name": "KZG"
+    }
+  ],
+  "probs": [
+    53,
+    47
+  ]
+}
