@@ -1,0 +1,21 @@
+{
+  "matchId": 1832136,
+  "game": "cs2",
+  "createdAt": "2026-12-05T13:15:59.970Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 139692,
+      "name": "ex-ASTRAL"
+    },
+    {
+      "id": 138899,
+      "name": "maybe"
+    }
+  ],
+  "probs": [
+    72,
+    28
+  ]
+}
