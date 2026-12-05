@@ -1,0 +1,21 @@
+{
+  "matchId": 1818317,
+  "game": "cs2",
+  "createdAt": "2026-12-05T13:45:17.760Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 139594,
+      "name": "LUNTIKI"
+    },
+    {
+      "id": 135126,
+      "name": "FORZE Reload"
+    }
+  ],
+  "probs": [
+    35,
+    65
+  ]
+}
