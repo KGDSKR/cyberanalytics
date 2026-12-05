@@ -1,0 +1,21 @@
+{
+  "matchId": 1848598,
+  "game": "cs2",
+  "createdAt": "2026-12-05T21:45:50.783Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 134355,
+      "name": "Galorys"
+    },
+    {
+      "id": 138276,
+      "name": "ALKA GAMING"
+    }
+  ],
+  "probs": [
+    53,
+    47
+  ]
+}
