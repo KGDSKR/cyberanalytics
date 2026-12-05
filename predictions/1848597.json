@@ -1,0 +1,21 @@
+{
+  "matchId": 1848597,
+  "game": "cs2",
+  "createdAt": "2026-12-05T22:15:47.546Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 132800,
+      "name": "BESTIA"
+    },
+    {
+      "id": 139518,
+      "name": "Axorfy Gaming"
+    }
+  ],
+  "probs": [
+    67,
+    33
+  ]
+}
