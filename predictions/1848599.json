@@ -1,0 +1,21 @@
+{
+  "matchId": 1848599,
+  "game": "cs2",
+  "createdAt": "2026-12-05T21:45:15.814Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139449,
+      "name": "BARCA"
+    },
+    {
+      "id": 125863,
+      "name": "Isurus"
+    }
+  ],
+  "probs": [
+    44,
+    56
+  ]
+}
