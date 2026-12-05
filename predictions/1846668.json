@@ -1,0 +1,21 @@
+{
+  "matchId": 1846668,
+  "game": "cs2",
+  "createdAt": "2026-12-05T13:55:56.531Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 139343,
+      "name": "Sökerorg"
+    },
+    {
+      "id": 129494,
+      "name": "Kappa Bar"
+    }
+  ],
+  "probs": [
+    67,
+    33
+  ]
+}
