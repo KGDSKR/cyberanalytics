@@ -1,0 +1,21 @@
+{
+  "matchId": 1847900,
+  "game": "dota2",
+  "createdAt": "2026-12-05T12:05:57.668Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 137885,
+      "name": "PlayTime"
+    },
+    {
+      "id": 128329,
+      "name": "Xtreme Gaming"
+    }
+  ],
+  "probs": [
+    25,
+    75
+  ]
+}
