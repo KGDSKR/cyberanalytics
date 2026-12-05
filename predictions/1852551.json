@@ -1,0 +1,21 @@
+{
+  "matchId": 1852551,
+  "game": "cs2",
+  "createdAt": "2026-12-05T13:05:21.657Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 138281,
+      "name": "Passion Academy"
+    },
+    {
+      "id": 139626,
+      "name": "ex-Copenhagen Wolves"
+    }
+  ],
+  "probs": [
+    43,
+    57
+  ]
+}
