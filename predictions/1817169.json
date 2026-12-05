@@ -1,0 +1,21 @@
+{
+  "matchId": 1817169,
+  "game": "cs2",
+  "createdAt": "2026-12-05T11:16:04.294Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 131505,
+      "name": "Aurora Gaming"
+    },
+    {
+      "id": 130564,
+      "name": "Team Falcons"
+    }
+  ],
+  "probs": [
+    56,
+    44
+  ]
+}
