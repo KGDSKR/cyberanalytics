@@ -1,0 +1,21 @@
+{
+  "matchId": 1854531,
+  "game": "cs2",
+  "createdAt": "2026-12-05T08:06:11.342Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139685,
+      "name": "Spectre Esports"
+    },
+    {
+      "id": 139713,
+      "name": "cddx"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
