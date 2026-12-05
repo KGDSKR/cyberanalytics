@@ -1,0 +1,21 @@
+{
+  "matchId": 1848736,
+  "game": "cs2",
+  "createdAt": "2026-12-05T17:45:53.195Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137739,
+      "name": "magic"
+    },
+    {
+      "id": 138101,
+      "name": "Inner Circle Academy"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
