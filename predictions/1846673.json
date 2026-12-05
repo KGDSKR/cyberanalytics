@@ -1,0 +1,21 @@
+{
+  "matchId": 1846673,
+  "game": "cs2",
+  "createdAt": "2026-12-05T13:45:52.834Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 138689,
+      "name": "Xept"
+    },
+    {
+      "id": 139293,
+      "name": "Coinstep United"
+    }
+  ],
+  "probs": [
+    70,
+    30
+  ]
+}
