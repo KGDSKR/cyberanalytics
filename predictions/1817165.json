@@ -1,0 +1,21 @@
+{
+  "matchId": 1817165,
+  "game": "cs2",
+  "createdAt": "2026-12-05T12:45:57.383Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 3210,
+      "name": "G2"
+    },
+    {
+      "id": 124523,
+      "name": "Spirit"
+    }
+  ],
+  "probs": [
+    82,
+    18
+  ]
+}
