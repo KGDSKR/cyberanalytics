@@ -1,0 +1,21 @@
+{
+  "matchId": 1846674,
+  "game": "cs2",
+  "createdAt": "2026-12-05T16:45:27.697Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 138689,
+      "name": "Xept"
+    },
+    {
+      "id": 129494,
+      "name": "Kappa Bar"
+    }
+  ],
+  "probs": [
+    44,
+    56
+  ]
+}
