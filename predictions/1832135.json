@@ -1,0 +1,21 @@
+{
+  "matchId": 1832135,
+  "game": "cs2",
+  "createdAt": "2026-12-05T10:46:09.270Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 130794,
+      "name": "BakS eSports"
+    },
+    {
+      "id": 129160,
+      "name": "MOUZ NXT"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
