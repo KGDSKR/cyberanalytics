@@ -1,0 +1,21 @@
+{
+  "matchId": 1848636,
+  "game": "cs2",
+  "createdAt": "2026-12-05T15:36:04.836Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 139122,
+      "name": "Not A Squad Esports"
+    },
+    {
+      "id": 139701,
+      "name": "bLight NV"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
