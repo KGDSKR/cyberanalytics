@@ -1,0 +1,21 @@
+{
+  "matchId": 1832138,
+  "game": "cs2",
+  "createdAt": "2026-12-05T17:55:49.389Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135126,
+      "name": "FORZE Reload"
+    },
+    {
+      "id": 135981,
+      "name": "Donstu Esports"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
