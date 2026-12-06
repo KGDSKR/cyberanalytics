@@ -1,0 +1,21 @@
+{
+  "matchId": 1846626,
+  "game": "cs2",
+  "createdAt": "2026-12-06T16:45:29.465Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135474,
+      "name": "Fire Flux Esports"
+    },
+    {
+      "id": 137444,
+      "name": "Spirit Academy Green"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
