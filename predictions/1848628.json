@@ -1,0 +1,21 @@
+{
+  "matchId": 1848628,
+  "game": "cs2",
+  "createdAt": "2026-12-06T15:45:58.666Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 139702,
+      "name": "Avengers"
+    },
+    {
+      "id": 137763,
+      "name": "Morningstar"
+    }
+  ],
+  "probs": [
+    73,
+    27
+  ]
+}
