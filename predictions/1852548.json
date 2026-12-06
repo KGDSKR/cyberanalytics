@@ -1,0 +1,21 @@
+{
+  "matchId": 1852548,
+  "game": "cs2",
+  "createdAt": "2026-12-06T14:05:56.431Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135474,
+      "name": "Fire Flux Esports"
+    },
+    {
+      "id": 138660,
+      "name": "WRAITH PCIFIC"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
