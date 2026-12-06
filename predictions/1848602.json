@@ -1,0 +1,21 @@
+{
+  "matchId": 1848602,
+  "game": "cs2",
+  "createdAt": "2026-12-06T21:04:42.087Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139449,
+      "name": "BARCA"
+    },
+    {
+      "id": 128378,
+      "name": "Procyon Gaming"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
