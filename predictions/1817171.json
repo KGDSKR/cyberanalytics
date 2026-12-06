@@ -1,0 +1,21 @@
+{
+  "matchId": 1817171,
+  "game": "cs2",
+  "createdAt": "2026-12-06T08:04:14.512Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 3218,
+      "name": "NIP"
+    },
+    {
+      "id": 133708,
+      "name": "Legacy"
+    }
+  ],
+  "probs": [
+    52,
+    48
+  ]
+}
