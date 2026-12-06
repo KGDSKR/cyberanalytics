@@ -1,0 +1,21 @@
+{
+  "matchId": 1848591,
+  "game": "cs2",
+  "createdAt": "2026-12-06T21:05:49.519Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 125751,
+      "name": "paiN"
+    },
+    {
+      "id": 138620,
+      "name": "Turma do Pagode"
+    }
+  ],
+  "probs": [
+    57,
+    43
+  ]
+}
