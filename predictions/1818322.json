@@ -1,0 +1,21 @@
+{
+  "matchId": 1818322,
+  "game": "cs2",
+  "createdAt": "2026-12-06T18:45:54.762Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 127976,
+      "name": "Infinite"
+    },
+    {
+      "id": 133063,
+      "name": "UNiTY esports"
+    }
+  ],
+  "probs": [
+    45,
+    55
+  ]
+}
