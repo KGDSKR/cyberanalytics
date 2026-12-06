@@ -1,0 +1,21 @@
+{
+  "matchId": 1858461,
+  "game": "cs2",
+  "createdAt": "2026-12-06T21:04:16.330Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138942,
+      "name": "Grêmio Esports"
+    },
+    {
+      "id": 139602,
+      "name": "TROPA DO MICHA"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
