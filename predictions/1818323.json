@@ -1,0 +1,21 @@
+{
+  "matchId": 1818323,
+  "game": "cs2",
+  "createdAt": "2026-12-06T14:05:23.806Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 138841,
+      "name": "WBT"
+    },
+    {
+      "id": 139594,
+      "name": "LUNTIKI"
+    }
+  ],
+  "probs": [
+    74,
+    26
+  ]
+}
