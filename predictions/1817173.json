@@ -1,0 +1,21 @@
+{
+  "matchId": 1817173,
+  "game": "cs2",
+  "createdAt": "2026-12-06T13:45:51.251Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 3240,
+      "name": "MOUZ"
+    },
+    {
+      "id": 124523,
+      "name": "Spirit"
+    }
+  ],
+  "probs": [
+    78,
+    22
+  ]
+}
