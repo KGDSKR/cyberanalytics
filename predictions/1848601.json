@@ -1,0 +1,21 @@
+{
+  "matchId": 1848601,
+  "game": "cs2",
+  "createdAt": "2026-12-06T21:05:13.930Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139518,
+      "name": "Axorfy Gaming"
+    },
+    {
+      "id": 138276,
+      "name": "ALKA GAMING"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
