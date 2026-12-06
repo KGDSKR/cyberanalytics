@@ -1,0 +1,21 @@
+{
+  "matchId": 1847922,
+  "game": "dota2",
+  "createdAt": "2026-12-06T17:55:55.963Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137588,
+      "name": "GamerLegion"
+    },
+    {
+      "id": 137417,
+      "name": "Inner Circle x Insanity"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
