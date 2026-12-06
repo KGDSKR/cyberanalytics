@@ -1,0 +1,21 @@
+{
+  "matchId": 1848680,
+  "game": "cs2",
+  "createdAt": "2026-12-06T01:45:37.495Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 133997,
+      "name": "regain"
+    },
+    {
+      "id": 129240,
+      "name": "Villainous"
+    }
+  ],
+  "probs": [
+    56,
+    44
+  ]
+}
