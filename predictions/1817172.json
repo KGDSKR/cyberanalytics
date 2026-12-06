@@ -1,0 +1,21 @@
+{
+  "matchId": 1817172,
+  "game": "cs2",
+  "createdAt": "2026-12-06T09:35:53.379Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3216,
+      "name": "Natus Vincere"
+    },
+    {
+      "id": 131505,
+      "name": "Aurora Gaming"
+    }
+  ],
+  "probs": [
+    92,
+    8
+  ]
+}
