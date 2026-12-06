@@ -1,0 +1,21 @@
+{
+  "matchId": 1818320,
+  "game": "cs2",
+  "createdAt": "2026-12-06T16:46:01.551Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 135673,
+      "name": "Nuclear TigeRES"
+    },
+    {
+      "id": 139575,
+      "name": "33"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
