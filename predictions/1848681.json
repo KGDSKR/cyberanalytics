@@ -1,0 +1,21 @@
+{
+  "matchId": 1848681,
+  "game": "cs2",
+  "createdAt": "2026-12-06T01:44:59.663Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139156,
+      "name": "Kodex Esports"
+    },
+    {
+      "id": 136318,
+      "name": "Marsborne"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
