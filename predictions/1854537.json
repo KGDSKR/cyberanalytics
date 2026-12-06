@@ -1,0 +1,21 @@
+{
+  "matchId": 1854537,
+  "game": "cs2",
+  "createdAt": "2026-12-06T13:15:54.851Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 134405,
+      "name": "Vexar"
+    },
+    {
+      "id": 135981,
+      "name": "Donstu Esports"
+    }
+  ],
+  "probs": [
+    45,
+    55
+  ]
+}
