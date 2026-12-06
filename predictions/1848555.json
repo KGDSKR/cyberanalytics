@@ -1,0 +1,21 @@
+{
+  "matchId": 1848555,
+  "game": "cs2",
+  "createdAt": "2026-12-06T11:05:54.698Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 138092,
+      "name": "Abyssal"
+    },
+    {
+      "id": 127125,
+      "name": "MARKandLARRY"
+    }
+  ],
+  "probs": [
+    70,
+    30
+  ]
+}
