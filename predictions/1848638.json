@@ -1,0 +1,21 @@
+{
+  "matchId": 1848638,
+  "game": "cs2",
+  "createdAt": "2026-12-06T14:15:19.309Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139430,
+      "name": "Wept Xyloid Melancholy"
+    },
+    {
+      "id": 139701,
+      "name": "bLight NV"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
