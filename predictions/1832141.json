@@ -1,0 +1,21 @@
+{
+  "matchId": 1832141,
+  "game": "cs2",
+  "createdAt": "2026-12-06T16:35:58.198Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 136560,
+      "name": "Phantom"
+    },
+    {
+      "id": 139603,
+      "name": "Hype Tech"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
