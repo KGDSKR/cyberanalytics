@@ -1,0 +1,21 @@
+{
+  "matchId": 1848637,
+  "game": "cs2",
+  "createdAt": "2026-12-06T15:15:59.486Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 138151,
+      "name": "NEXVOID"
+    },
+    {
+      "id": 139710,
+      "name": "ex-Alter Ego"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
