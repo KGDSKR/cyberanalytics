@@ -1,0 +1,21 @@
+{
+  "matchId": 1832139,
+  "game": "cs2",
+  "createdAt": "2026-12-06T08:10:09.009Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139200,
+      "name": "Nice Try"
+    },
+    {
+      "id": 139491,
+      "name": "Lunacy Team"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
