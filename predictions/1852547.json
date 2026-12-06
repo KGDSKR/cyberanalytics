@@ -1,0 +1,21 @@
+{
+  "matchId": 1852547,
+  "game": "cs2",
+  "createdAt": "2026-12-06T08:07:58.431Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137861,
+      "name": "STATE"
+    },
+    {
+      "id": 138685,
+      "name": "Esport Academy Copenhagen"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
