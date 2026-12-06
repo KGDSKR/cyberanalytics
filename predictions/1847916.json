@@ -1,0 +1,21 @@
+{
+  "matchId": 1847916,
+  "game": "dota2",
+  "createdAt": "2026-12-06T15:55:26.186Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 135712,
+      "name": "PARIVISION"
+    },
+    {
+      "id": 133882,
+      "name": "Aurora"
+    }
+  ],
+  "probs": [
+    82,
+    18
+  ]
+}
