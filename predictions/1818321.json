@@ -1,0 +1,21 @@
+{
+  "matchId": 1818321,
+  "game": "cs2",
+  "createdAt": "2026-12-06T08:11:19.490Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139443,
+      "name": "XMETA"
+    },
+    {
+      "id": 128519,
+      "name": "GenOne"
+    }
+  ],
+  "probs": [
+    66,
+    34
+  ]
+}
