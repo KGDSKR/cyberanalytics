@@ -1,0 +1,21 @@
+{
+  "matchId": 1847918,
+  "game": "dota2",
+  "createdAt": "2026-12-06T16:16:04.073Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 139547,
+      "name": "DO KONCA"
+    },
+    {
+      "id": 138842,
+      "name": "HULIGANI"
+    }
+  ],
+  "probs": [
+    73,
+    27
+  ]
+}
