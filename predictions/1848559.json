@@ -1,0 +1,21 @@
+{
+  "matchId": 1848559,
+  "game": "cs2",
+  "createdAt": "2026-12-06T12:05:16.788Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 133497,
+      "name": "KZG"
+    },
+    {
+      "id": 139189,
+      "name": "Staqued"
+    }
+  ],
+  "probs": [
+    83,
+    17
+  ]
+}
