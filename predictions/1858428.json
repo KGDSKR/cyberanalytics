@@ -1,0 +1,21 @@
+{
+  "matchId": 1858428,
+  "game": "cs2",
+  "createdAt": "2026-12-07T13:45:24.833Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 132426,
+      "name": "Lazer Cats"
+    },
+    {
+      "id": 133725,
+      "name": "Alliance"
+    }
+  ],
+  "probs": [
+    36,
+    64
+  ]
+}
