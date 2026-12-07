@@ -1,0 +1,21 @@
+{
+  "matchId": 1852552,
+  "game": "cs2",
+  "createdAt": "2026-12-07T08:04:46.525Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135474,
+      "name": "Fire Flux Esports"
+    },
+    {
+      "id": 139013,
+      "name": "Teletubisie"
+    }
+  ],
+  "probs": [
+    53,
+    47
+  ]
+}
