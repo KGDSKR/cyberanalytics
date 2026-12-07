@@ -1,0 +1,21 @@
+{
+  "matchId": 1847927,
+  "game": "dota2",
+  "createdAt": "2026-12-07T10:08:44.734Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 1699,
+      "name": "Natus Vincere"
+    },
+    {
+      "id": 1647,
+      "name": "Team Liquid"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
