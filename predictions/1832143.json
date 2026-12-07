@@ -1,0 +1,21 @@
+{
+  "matchId": 1832143,
+  "game": "cs2",
+  "createdAt": "2026-12-07T13:06:44.537Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 134188,
+      "name": "Johnny Speeds"
+    },
+    {
+      "id": 139491,
+      "name": "Lunacy Team"
+    }
+  ],
+  "probs": [
+    83,
+    17
+  ]
+}
