@@ -1,0 +1,21 @@
+{
+  "matchId": 1846627,
+  "game": "cs2",
+  "createdAt": "2026-12-07T17:27:35.186Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 137356,
+      "name": "JUMBO TEAM"
+    },
+    {
+      "id": 138618,
+      "name": "Vitality Academy"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
