@@ -1,0 +1,21 @@
+{
+  "matchId": 1848639,
+  "game": "cs2",
+  "createdAt": "2026-12-07T14:16:12.084Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137155,
+      "name": "Kaleido Gaming"
+    },
+    {
+      "id": 138151,
+      "name": "NEXVOID"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
