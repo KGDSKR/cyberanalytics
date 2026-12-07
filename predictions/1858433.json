@@ -1,0 +1,21 @@
+{
+  "matchId": 1858433,
+  "game": "cs2",
+  "createdAt": "2026-12-07T13:35:37.034Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139200,
+      "name": "Nice Try"
+    },
+    {
+      "id": 135381,
+      "name": "Apogee Esports"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
