@@ -1,0 +1,21 @@
+{
+  "matchId": 1818326,
+  "game": "cs2",
+  "createdAt": "2026-12-07T18:08:17.804Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 135673,
+      "name": "Nuclear TigeRES"
+    },
+    {
+      "id": 133063,
+      "name": "UNiTY esports"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
