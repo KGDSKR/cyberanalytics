@@ -1,0 +1,21 @@
+{
+  "matchId": 1854542,
+  "game": "cs2",
+  "createdAt": "2026-12-07T12:55:58.908Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 135474,
+      "name": "Fire Flux Esports"
+    },
+    {
+      "id": 139332,
+      "name": "Glitch Agency"
+    }
+  ],
+  "probs": [
+    26,
+    74
+  ]
+}
