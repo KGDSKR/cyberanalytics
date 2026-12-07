@@ -1,0 +1,21 @@
+{
+  "matchId": 1835011,
+  "game": "dota2",
+  "createdAt": "2026-12-07T13:27:03.903Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 139124,
+      "name": "Team Synapse"
+    },
+    {
+      "id": 127965,
+      "name": "Hokori"
+    }
+  ],
+  "probs": [
+    80,
+    20
+  ]
+}
