@@ -1,0 +1,21 @@
+{
+  "matchId": 1832144,
+  "game": "cs2",
+  "createdAt": "2026-12-07T16:57:14.793Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 139692,
+      "name": "ex-ASTRAL"
+    },
+    {
+      "id": 130794,
+      "name": "BakS eSports"
+    }
+  ],
+  "probs": [
+    78,
+    22
+  ]
+}
