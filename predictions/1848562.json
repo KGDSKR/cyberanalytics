@@ -1,0 +1,21 @@
+{
+  "matchId": 1848562,
+  "game": "cs2",
+  "createdAt": "2026-12-07T09:10:04.533Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 127125,
+      "name": "MARKandLARRY"
+    },
+    {
+      "id": 139697,
+      "name": "Zylic Gaming"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
