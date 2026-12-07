@@ -1,0 +1,21 @@
+{
+  "matchId": 1854541,
+  "game": "cs2",
+  "createdAt": "2026-12-07T08:04:06.905Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138610,
+      "name": "Walczaki"
+    },
+    {
+      "id": 138812,
+      "name": "Noir Verse"
+    }
+  ],
+  "probs": [
+    22,
+    78
+  ]
+}
