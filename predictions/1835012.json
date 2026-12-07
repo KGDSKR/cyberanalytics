@@ -1,0 +1,21 @@
+{
+  "matchId": 1835012,
+  "game": "dota2",
+  "createdAt": "2026-12-07T17:19:23.957Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 138761,
+      "name": "4ikibamboni"
+    },
+    {
+      "id": 139389,
+      "name": "old blood"
+    }
+  ],
+  "probs": [
+    74,
+    26
+  ]
+}
