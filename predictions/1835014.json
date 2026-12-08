@@ -1,0 +1,21 @@
+{
+  "matchId": 1835014,
+  "game": "dota2",
+  "createdAt": "2026-12-08T08:11:41.138Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139124,
+      "name": "Team Synapse"
+    },
+    {
+      "id": 138761,
+      "name": "4ikibamboni"
+    }
+  ],
+  "probs": [
+    53,
+    47
+  ]
+}
