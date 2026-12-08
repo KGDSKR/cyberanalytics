@@ -1,0 +1,21 @@
+{
+  "matchId": 1848641,
+  "game": "cs2",
+  "createdAt": "2026-12-08T15:54:40.350Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 137155,
+      "name": "Kaleido Gaming"
+    },
+    {
+      "id": 139430,
+      "name": "Wept Xyloid Melancholy"
+    }
+  ],
+  "probs": [
+    72,
+    28
+  ]
+}
