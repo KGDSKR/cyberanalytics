@@ -1,0 +1,21 @@
+{
+  "matchId": 1832147,
+  "game": "cs2",
+  "createdAt": "2026-12-08T17:20:08.632Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138975,
+      "name": "Butterfly"
+    },
+    {
+      "id": 135981,
+      "name": "Donstu Esports"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
