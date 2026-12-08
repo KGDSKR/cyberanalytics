@@ -1,0 +1,21 @@
+{
+  "matchId": 1859694,
+  "game": "dota2",
+  "createdAt": "2026-12-08T17:05:50.249Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 135854,
+      "name": "Zero Tenacity"
+    },
+    {
+      "id": 139662,
+      "name": "V"
+    }
+  ],
+  "probs": [
+    1,
+    99
+  ]
+}
