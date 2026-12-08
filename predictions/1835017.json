@@ -1,0 +1,21 @@
+{
+  "matchId": 1835017,
+  "game": "dota2",
+  "createdAt": "2026-12-08T21:54:18.588Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 137685,
+      "name": "Amaru Gaming"
+    },
+    {
+      "id": 138761,
+      "name": "4ikibamboni"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
