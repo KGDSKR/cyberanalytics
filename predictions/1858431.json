@@ -1,0 +1,21 @@
+{
+  "matchId": 1858431,
+  "game": "cs2",
+  "createdAt": "2026-12-08T15:47:01.978Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 132426,
+      "name": "Lazer Cats"
+    },
+    {
+      "id": 138976,
+      "name": "WBT Academy"
+    }
+  ],
+  "probs": [
+    18,
+    82
+  ]
+}
