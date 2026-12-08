@@ -1,0 +1,21 @@
+{
+  "matchId": 1858436,
+  "game": "cs2",
+  "createdAt": "2026-12-08T13:07:03.898Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139320,
+      "name": "PRIVATE"
+    },
+    {
+      "id": 139575,
+      "name": "33"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
