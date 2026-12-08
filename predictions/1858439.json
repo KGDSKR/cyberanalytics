@@ -1,0 +1,21 @@
+{
+  "matchId": 1858439,
+  "game": "cs2",
+  "createdAt": "2026-12-08T17:46:11.703Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137739,
+      "name": "magic"
+    },
+    {
+      "id": 127976,
+      "name": "Infinite"
+    }
+  ],
+  "probs": [
+    52,
+    48
+  ]
+}
