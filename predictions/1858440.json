@@ -1,0 +1,21 @@
+{
+  "matchId": 1858440,
+  "game": "cs2",
+  "createdAt": "2026-12-08T17:15:32.651Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 125785,
+      "name": "Movistar KOI"
+    },
+    {
+      "id": 139575,
+      "name": "33"
+    }
+  ],
+  "probs": [
+    43,
+    57
+  ]
+}
