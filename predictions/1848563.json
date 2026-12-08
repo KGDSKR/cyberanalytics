@@ -1,0 +1,21 @@
+{
+  "matchId": 1848563,
+  "game": "cs2",
+  "createdAt": "2026-12-08T09:06:23.952Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 127114,
+      "name": "Rooster"
+    },
+    {
+      "id": 127125,
+      "name": "MARKandLARRY"
+    }
+  ],
+  "probs": [
+    44,
+    56
+  ]
+}
