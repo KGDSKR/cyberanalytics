@@ -1,0 +1,21 @@
+{
+  "matchId": 1858421,
+  "game": "cs2",
+  "createdAt": "2026-12-08T15:56:34.405Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 127976,
+      "name": "Infinite"
+    },
+    {
+      "id": 137546,
+      "name": "Acend"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
