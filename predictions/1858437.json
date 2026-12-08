@@ -1,0 +1,21 @@
+{
+  "matchId": 1858437,
+  "game": "cs2",
+  "createdAt": "2026-12-08T17:08:00.811Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3288,
+      "name": "Virtus.pro"
+    },
+    {
+      "id": 138976,
+      "name": "WBT Academy"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
