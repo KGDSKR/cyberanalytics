@@ -1,0 +1,21 @@
+{
+  "matchId": 1854546,
+  "game": "cs2",
+  "createdAt": "2026-12-08T08:05:23.120Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135321,
+      "name": "G2 Ares"
+    },
+    {
+      "id": 137444,
+      "name": "Spirit Academy Green"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
