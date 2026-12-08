@@ -1,0 +1,21 @@
+{
+  "matchId": 1835016,
+  "game": "dota2",
+  "createdAt": "2026-12-08T17:04:47.438Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 127965,
+      "name": "Hokori"
+    },
+    {
+      "id": 139663,
+      "name": "Troll Division"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
