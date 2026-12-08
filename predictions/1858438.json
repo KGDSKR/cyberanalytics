@@ -1,0 +1,21 @@
+{
+  "matchId": 1858438,
+  "game": "cs2",
+  "createdAt": "2026-12-08T17:28:53.750Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135381,
+      "name": "Apogee Esports"
+    },
+    {
+      "id": 137289,
+      "name": "Team Nemesis"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
