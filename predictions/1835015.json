@@ -1,0 +1,21 @@
+{
+  "matchId": 1835015,
+  "game": "dota2",
+  "createdAt": "2026-12-08T11:56:20.993Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139389,
+      "name": "old blood"
+    },
+    {
+      "id": 139663,
+      "name": "Troll Division"
+    }
+  ],
+  "probs": [
+    47,
+    53
+  ]
+}
