@@ -1,0 +1,21 @@
+{
+  "matchId": 1832148,
+  "game": "cs2",
+  "createdAt": "2026-12-08T16:06:27.585Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139603,
+      "name": "Hype Tech"
+    },
+    {
+      "id": 139685,
+      "name": "Spectre Esports"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
