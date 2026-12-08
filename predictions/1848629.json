@@ -1,0 +1,21 @@
+{
+  "matchId": 1848629,
+  "game": "cs2",
+  "createdAt": "2026-12-08T15:57:19.420Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 3248,
+      "name": "TYLOO"
+    },
+    {
+      "id": 139702,
+      "name": "Avengers"
+    }
+  ],
+  "probs": [
+    82,
+    18
+  ]
+}
