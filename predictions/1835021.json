@@ -1,0 +1,21 @@
+{
+  "matchId": 1835021,
+  "game": "dota2",
+  "createdAt": "2026-12-09T18:27:59.304Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137685,
+      "name": "Amaru Gaming"
+    },
+    {
+      "id": 127965,
+      "name": "Hokori"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
