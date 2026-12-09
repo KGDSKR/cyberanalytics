@@ -1,0 +1,21 @@
+{
+  "matchId": 1859176,
+  "game": "cs2",
+  "createdAt": "2026-12-09T22:33:39.464Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 138524,
+      "name": "QUINTESSÊNCIA"
+    },
+    {
+      "id": 138939,
+      "name": "Rush"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
