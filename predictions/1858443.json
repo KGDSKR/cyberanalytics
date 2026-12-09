@@ -1,0 +1,21 @@
+{
+  "matchId": 1858443,
+  "game": "cs2",
+  "createdAt": "2026-12-09T17:36:52.152Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137289,
+      "name": "Team Nemesis"
+    },
+    {
+      "id": 137739,
+      "name": "magic"
+    }
+  ],
+  "probs": [
+    47,
+    53
+  ]
+}
