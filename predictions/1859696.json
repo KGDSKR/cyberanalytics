@@ -1,0 +1,21 @@
+{
+  "matchId": 1859696,
+  "game": "dota2",
+  "createdAt": "2026-12-09T09:06:38.410Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 134208,
+      "name": "Kalmychata"
+    },
+    {
+      "id": 129891,
+      "name": "InterActive Philippines"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
