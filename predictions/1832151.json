@@ -1,0 +1,21 @@
+{
+  "matchId": 1832151,
+  "game": "cs2",
+  "createdAt": "2026-12-09T19:55:05.203Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 138975,
+      "name": "Butterfly"
+    },
+    {
+      "id": 133269,
+      "name": "Leo Team"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
