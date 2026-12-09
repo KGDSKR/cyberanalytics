@@ -1,0 +1,21 @@
+{
+  "matchId": 1832150,
+  "game": "cs2",
+  "createdAt": "2026-12-09T16:26:59.098Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 134188,
+      "name": "Johnny Speeds"
+    },
+    {
+      "id": 139685,
+      "name": "Spectre Esports"
+    }
+  ],
+  "probs": [
+    82,
+    18
+  ]
+}
