@@ -1,0 +1,21 @@
+{
+  "matchId": 1835019,
+  "game": "dota2",
+  "createdAt": "2026-12-09T16:56:51.964Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 138761,
+      "name": "4ikibamboni"
+    },
+    {
+      "id": 127965,
+      "name": "Hokori"
+    }
+  ],
+  "probs": [
+    78,
+    22
+  ]
+}
