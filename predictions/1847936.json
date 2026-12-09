@@ -1,0 +1,21 @@
+{
+  "matchId": 1847936,
+  "game": "dota2",
+  "createdAt": "2026-12-09T10:06:17.833Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 134536,
+      "name": "1w Team"
+    },
+    {
+      "id": 128329,
+      "name": "Xtreme Gaming"
+    }
+  ],
+  "probs": [
+    52,
+    48
+  ]
+}
