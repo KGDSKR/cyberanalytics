@@ -1,0 +1,21 @@
+{
+  "matchId": 1846624,
+  "game": "cs2",
+  "createdAt": "2026-12-09T16:57:39.792Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137474,
+      "name": "OLDBOYS PL"
+    },
+    {
+      "id": 138875,
+      "name": "Al Ahli"
+    }
+  ],
+  "probs": [
+    46,
+    54
+  ]
+}
