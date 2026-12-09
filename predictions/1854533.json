@@ -1,0 +1,21 @@
+{
+  "matchId": 1854533,
+  "game": "cs2",
+  "createdAt": "2026-12-09T08:04:04.838Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139713,
+      "name": "cddx"
+    },
+    {
+      "id": 139491,
+      "name": "Lunacy Team"
+    }
+  ],
+  "probs": [
+    46,
+    54
+  ]
+}
