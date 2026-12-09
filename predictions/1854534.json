@@ -1,0 +1,21 @@
+{
+  "matchId": 1854534,
+  "game": "cs2",
+  "createdAt": "2026-12-09T10:47:25.376Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139685,
+      "name": "Spectre Esports"
+    },
+    {
+      "id": 139580,
+      "name": "Tulpar"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
