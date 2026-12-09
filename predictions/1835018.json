@@ -1,0 +1,21 @@
+{
+  "matchId": 1835018,
+  "game": "dota2",
+  "createdAt": "2026-12-09T08:05:47.942Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139124,
+      "name": "Team Synapse"
+    },
+    {
+      "id": 139663,
+      "name": "Troll Division"
+    }
+  ],
+  "probs": [
+    66,
+    34
+  ]
+}
