@@ -1,0 +1,21 @@
+{
+  "matchId": 1848642,
+  "game": "cs2",
+  "createdAt": "2026-12-09T14:16:14.694Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139702,
+      "name": "Avengers"
+    },
+    {
+      "id": 139430,
+      "name": "Wept Xyloid Melancholy"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
