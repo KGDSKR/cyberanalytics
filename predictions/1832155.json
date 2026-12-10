@@ -1,0 +1,21 @@
+{
+  "matchId": 1832155,
+  "game": "cs2",
+  "createdAt": "2026-12-10T17:25:52.595Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135381,
+      "name": "Apogee Esports"
+    },
+    {
+      "id": 139692,
+      "name": "ex-ASTRAL"
+    }
+  ],
+  "probs": [
+    35,
+    65
+  ]
+}
