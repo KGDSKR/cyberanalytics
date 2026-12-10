@@ -1,0 +1,21 @@
+{
+  "matchId": 1854538,
+  "game": "cs2",
+  "createdAt": "2026-12-10T08:03:52.722Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 133269,
+      "name": "Leo Team"
+    },
+    {
+      "id": 135981,
+      "name": "Donstu Esports"
+    }
+  ],
+  "probs": [
+    66,
+    34
+  ]
+}
