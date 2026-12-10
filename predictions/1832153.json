@@ -1,0 +1,21 @@
+{
+  "matchId": 1832153,
+  "game": "cs2",
+  "createdAt": "2026-12-10T13:14:24.419Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 128519,
+      "name": "GenOne"
+    },
+    {
+      "id": 138974,
+      "name": "ex-RUSTEC"
+    }
+  ],
+  "probs": [
+    22,
+    78
+  ]
+}
