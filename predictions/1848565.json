@@ -1,0 +1,21 @@
+{
+  "matchId": 1848565,
+  "game": "cs2",
+  "createdAt": "2026-12-10T11:56:07.297Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 125873,
+      "name": "Ground Zero"
+    },
+    {
+      "id": 138092,
+      "name": "Abyssal"
+    }
+  ],
+  "probs": [
+    56,
+    44
+  ]
+}
