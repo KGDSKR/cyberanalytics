@@ -1,0 +1,21 @@
+{
+  "matchId": 1859699,
+  "game": "dota2",
+  "createdAt": "2026-12-10T19:06:38.542Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139600,
+      "name": "Red John"
+    },
+    {
+      "id": 134208,
+      "name": "Kalmychata"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
