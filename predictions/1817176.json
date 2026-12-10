@@ -1,0 +1,21 @@
+{
+  "matchId": 1817176,
+  "game": "cs2",
+  "createdAt": "2026-12-10T08:06:18.439Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3210,
+      "name": "G2"
+    },
+    {
+      "id": 3218,
+      "name": "NIP"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
