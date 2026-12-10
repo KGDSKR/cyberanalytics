@@ -1,0 +1,21 @@
+{
+  "matchId": 1832154,
+  "game": "cs2",
+  "createdAt": "2026-12-10T15:08:05.794Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3222,
+      "name": "Envy"
+    },
+    {
+      "id": 134188,
+      "name": "Johnny Speeds"
+    }
+  ],
+  "probs": [
+    52,
+    48
+  ]
+}
