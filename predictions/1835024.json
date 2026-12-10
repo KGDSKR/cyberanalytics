@@ -1,0 +1,21 @@
+{
+  "matchId": 1835024,
+  "game": "dota2",
+  "createdAt": "2026-12-10T15:16:25.458Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137685,
+      "name": "Amaru Gaming"
+    },
+    {
+      "id": 139663,
+      "name": "Troll Division"
+    }
+  ],
+  "probs": [
+    70,
+    30
+  ]
+}
