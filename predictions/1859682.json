@@ -1,0 +1,21 @@
+{
+  "matchId": 1859682,
+  "game": "dota2",
+  "createdAt": "2026-12-10T13:15:42.071Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138442,
+      "name": "MODUS"
+    },
+    {
+      "id": 139664,
+      "name": "Legends Gaming"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
