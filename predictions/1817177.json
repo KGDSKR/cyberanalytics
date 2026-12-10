@@ -1,0 +1,21 @@
+{
+  "matchId": 1817177,
+  "game": "cs2",
+  "createdAt": "2026-12-10T12:36:01.184Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 136955,
+      "name": "FUT Esports"
+    },
+    {
+      "id": 3216,
+      "name": "Natus Vincere"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
