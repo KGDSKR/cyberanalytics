@@ -1,0 +1,21 @@
+{
+  "matchId": 1835025,
+  "game": "dota2",
+  "createdAt": "2026-12-10T17:07:04.095Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137685,
+      "name": "Amaru Gaming"
+    },
+    {
+      "id": 139389,
+      "name": "old blood"
+    }
+  ],
+  "probs": [
+    67,
+    33
+  ]
+}
