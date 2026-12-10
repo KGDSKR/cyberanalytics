@@ -1,0 +1,21 @@
+{
+  "matchId": 1835023,
+  "game": "dota2",
+  "createdAt": "2026-12-10T12:56:17.837Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 127965,
+      "name": "Hokori"
+    },
+    {
+      "id": 139389,
+      "name": "old blood"
+    }
+  ],
+  "probs": [
+    45,
+    55
+  ]
+}
