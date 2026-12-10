@@ -1,0 +1,21 @@
+{
+  "matchId": 1848607,
+  "game": "cs2",
+  "createdAt": "2026-12-10T22:53:51.327Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 135468,
+      "name": "ShindeN"
+    },
+    {
+      "id": 138988,
+      "name": "DENDELE CS"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
