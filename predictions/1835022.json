@@ -1,0 +1,21 @@
+{
+  "matchId": 1835022,
+  "game": "dota2",
+  "createdAt": "2026-12-10T08:06:59.358Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138761,
+      "name": "4ikibamboni"
+    },
+    {
+      "id": 139663,
+      "name": "Troll Division"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
