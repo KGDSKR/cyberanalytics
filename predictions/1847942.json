@@ -1,0 +1,21 @@
+{
+  "matchId": 1847942,
+  "game": "dota2",
+  "createdAt": "2026-12-11T11:25:30.703Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139547,
+      "name": "DO KONCA"
+    },
+    {
+      "id": 128329,
+      "name": "Xtreme Gaming"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
