@@ -1,0 +1,21 @@
+{
+  "matchId": 1854544,
+  "game": "cs2",
+  "createdAt": "2026-12-11T11:26:03.425Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138812,
+      "name": "Noir Verse"
+    },
+    {
+      "id": 139332,
+      "name": "Glitch Agency"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
