@@ -1,0 +1,21 @@
+{
+  "matchId": 1859700,
+  "game": "dota2",
+  "createdAt": "2026-12-11T13:46:03.192Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137417,
+      "name": "Inner Circle x Insanity"
+    },
+    {
+      "id": 134208,
+      "name": "Kalmychata"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
