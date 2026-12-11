@@ -1,0 +1,21 @@
+{
+  "matchId": 1832158,
+  "game": "cs2",
+  "createdAt": "2026-12-11T16:27:00.396Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 127976,
+      "name": "Infinite"
+    },
+    {
+      "id": 139603,
+      "name": "Hype Tech"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
