@@ -1,0 +1,21 @@
+{
+  "matchId": 1661665,
+  "game": "cs2",
+  "createdAt": "2026-12-11T13:46:37.712Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139187,
+      "name": "BLUEJAYS.de"
+    },
+    {
+      "id": 128258,
+      "name": "Entropy"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
