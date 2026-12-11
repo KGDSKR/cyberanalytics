@@ -1,0 +1,21 @@
+{
+  "matchId": 1832157,
+  "game": "cs2",
+  "createdAt": "2026-12-11T12:16:23.977Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 133063,
+      "name": "UNiTY esports"
+    },
+    {
+      "id": 136560,
+      "name": "Phantom"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
