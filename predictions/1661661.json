@@ -1,0 +1,21 @@
+{
+  "matchId": 1661661,
+  "game": "cs2",
+  "createdAt": "2026-12-11T09:06:09.416Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 126694,
+      "name": "BIG Academy"
+    },
+    {
+      "id": 139187,
+      "name": "BLUEJAYS.de"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
