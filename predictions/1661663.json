@@ -1,0 +1,21 @@
+{
+  "matchId": 1661663,
+  "game": "cs2",
+  "createdAt": "2026-12-11T17:05:37.358Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 126694,
+      "name": "BIG Academy"
+    },
+    {
+      "id": 129380,
+      "name": "Playing Ducks"
+    }
+  ],
+  "probs": [
+    55,
+    45
+  ]
+}
