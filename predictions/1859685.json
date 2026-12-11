@@ -1,0 +1,21 @@
+{
+  "matchId": 1859685,
+  "game": "dota2",
+  "createdAt": "2026-12-11T17:06:15.201Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139124,
+      "name": "Team Synapse"
+    },
+    {
+      "id": 137540,
+      "name": "Spirit Academy"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
