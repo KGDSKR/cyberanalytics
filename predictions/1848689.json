@@ -1,0 +1,21 @@
+{
+  "matchId": 1848689,
+  "game": "cs2",
+  "createdAt": "2026-12-11T03:03:33.659Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 132366,
+      "name": "LAG Gaming"
+    },
+    {
+      "id": 137510,
+      "name": "Voca"
+    }
+  ],
+  "probs": [
+    20,
+    80
+  ]
+}
