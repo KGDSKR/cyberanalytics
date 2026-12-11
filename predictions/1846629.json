@@ -1,0 +1,21 @@
+{
+  "matchId": 1846629,
+  "game": "cs2",
+  "createdAt": "2026-12-11T15:07:07.093Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135474,
+      "name": "Fire Flux Esports"
+    },
+    {
+      "id": 137356,
+      "name": "JUMBO TEAM"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
