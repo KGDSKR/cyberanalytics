@@ -1,0 +1,21 @@
+{
+  "matchId": 1846628,
+  "game": "cs2",
+  "createdAt": "2026-12-11T17:15:47.478Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 137474,
+      "name": "OLDBOYS PL"
+    },
+    {
+      "id": 137538,
+      "name": "B8 Academy"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
