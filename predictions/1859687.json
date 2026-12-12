@@ -1,0 +1,21 @@
+{
+  "matchId": 1859687,
+  "game": "dota2",
+  "createdAt": "2026-12-12T18:06:02.856Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139124,
+      "name": "Team Synapse"
+    },
+    {
+      "id": 128357,
+      "name": "PuckChamp"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
