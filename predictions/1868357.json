@@ -1,0 +1,21 @@
+{
+  "matchId": 1868357,
+  "game": "cs2",
+  "createdAt": "2026-12-12T08:03:59.067Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137953,
+      "name": "Fortress"
+    },
+    {
+      "id": 139740,
+      "name": "XPANDA"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
