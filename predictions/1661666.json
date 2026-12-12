@@ -1,0 +1,21 @@
+{
+  "matchId": 1661666,
+  "game": "cs2",
+  "createdAt": "2026-12-12T13:16:05.588Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 129380,
+      "name": "Playing Ducks"
+    },
+    {
+      "id": 128258,
+      "name": "Entropy"
+    }
+  ],
+  "probs": [
+    67,
+    33
+  ]
+}
