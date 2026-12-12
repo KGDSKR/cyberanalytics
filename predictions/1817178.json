@@ -1,0 +1,21 @@
+{
+  "matchId": 1817178,
+  "game": "cs2",
+  "createdAt": "2026-12-12T11:55:53.570Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139563,
+      "name": "THE ONE"
+    },
+    {
+      "id": 124530,
+      "name": "FURIA"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
