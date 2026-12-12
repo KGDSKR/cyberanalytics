@@ -1,0 +1,21 @@
+{
+  "matchId": 1832162,
+  "game": "cs2",
+  "createdAt": "2026-12-12T14:35:23.032Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135381,
+      "name": "Apogee Esports"
+    },
+    {
+      "id": 138974,
+      "name": "ex-RUSTEC"
+    }
+  ],
+  "probs": [
+    34,
+    66
+  ]
+}
