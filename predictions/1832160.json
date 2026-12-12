@@ -1,0 +1,21 @@
+{
+  "matchId": 1832160,
+  "game": "cs2",
+  "createdAt": "2026-12-12T12:25:43.400Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3222,
+      "name": "Envy"
+    },
+    {
+      "id": 133063,
+      "name": "UNiTY esports"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
