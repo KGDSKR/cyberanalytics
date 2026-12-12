@@ -1,0 +1,21 @@
+{
+  "matchId": 1854548,
+  "game": "cs2",
+  "createdAt": "2026-12-12T08:04:48.812Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137444,
+      "name": "Spirit Academy Green"
+    },
+    {
+      "id": 126491,
+      "name": "NAVI Junior"
+    }
+  ],
+  "probs": [
+    52,
+    48
+  ]
+}
