@@ -1,0 +1,21 @@
+{
+  "matchId": 1661664,
+  "game": "cs2",
+  "createdAt": "2026-12-12T17:05:18.481Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 126694,
+      "name": "BIG Academy"
+    },
+    {
+      "id": 128258,
+      "name": "Entropy"
+    }
+  ],
+  "probs": [
+    67,
+    33
+  ]
+}
