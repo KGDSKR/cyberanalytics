@@ -1,0 +1,21 @@
+{
+  "matchId": 1854549,
+  "game": "cs2",
+  "createdAt": "2026-12-12T11:15:51.298Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135321,
+      "name": "G2 Ares"
+    },
+    {
+      "id": 136846,
+      "name": "Prestige"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
