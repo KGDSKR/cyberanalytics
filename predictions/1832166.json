@@ -1,0 +1,21 @@
+{
+  "matchId": 1832166,
+  "game": "cs2",
+  "createdAt": "2026-12-13T13:56:04.647Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 3222,
+      "name": "Envy"
+    },
+    {
+      "id": 127976,
+      "name": "Infinite"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
