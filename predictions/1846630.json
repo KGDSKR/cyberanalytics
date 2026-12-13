@@ -1,0 +1,21 @@
+{
+  "matchId": 1846630,
+  "game": "cs2",
+  "createdAt": "2026-12-13T21:56:01.599Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 133991,
+      "name": "ZOTIX"
+    },
+    {
+      "id": 137474,
+      "name": "OLDBOYS PL"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
