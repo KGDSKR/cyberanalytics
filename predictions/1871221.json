@@ -1,0 +1,21 @@
+{
+  "matchId": 1871221,
+  "game": "cs2",
+  "createdAt": "2026-12-13T22:06:28.459Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138897,
+      "name": "TrafficPills Esports"
+    },
+    {
+      "id": 136059,
+      "name": "POOHANK"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
