@@ -1,0 +1,21 @@
+{
+  "matchId": 1871762,
+  "game": "cs2",
+  "createdAt": "2026-12-13T18:25:55.882Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135468,
+      "name": "ShindeN"
+    },
+    {
+      "id": 139754,
+      "name": "LA FALCONETA"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
