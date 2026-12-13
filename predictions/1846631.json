@@ -1,0 +1,21 @@
+{
+  "matchId": 1846631,
+  "game": "cs2",
+  "createdAt": "2026-12-13T19:18:53.341Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139353,
+      "name": "TTG Esports"
+    },
+    {
+      "id": 137356,
+      "name": "JUMBO TEAM"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
