@@ -1,0 +1,21 @@
+{
+  "matchId": 1867088,
+  "game": "dota2",
+  "createdAt": "2026-12-13T14:05:58.474Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135854,
+      "name": "Zero Tenacity"
+    },
+    {
+      "id": 139600,
+      "name": "Red John"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
