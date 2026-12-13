@@ -1,0 +1,21 @@
+{
+  "matchId": 1847962,
+  "game": "dota2",
+  "createdAt": "2026-12-13T10:06:10.079Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 1647,
+      "name": "Team Liquid"
+    },
+    {
+      "id": 134536,
+      "name": "1w Team"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
