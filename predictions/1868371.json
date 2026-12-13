@@ -1,0 +1,21 @@
+{
+  "matchId": 1868371,
+  "game": "cs2",
+  "createdAt": "2026-12-13T08:57:10.384Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139739,
+      "name": "VOIT"
+    },
+    {
+      "id": 139249,
+      "name": "WIMOK"
+    }
+  ],
+  "probs": [
+    49,
+    51
+  ]
+}
