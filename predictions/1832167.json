@@ -1,0 +1,21 @@
+{
+  "matchId": 1832167,
+  "game": "cs2",
+  "createdAt": "2026-12-13T10:05:32.519Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135673,
+      "name": "Nuclear TigeRES"
+    },
+    {
+      "id": 138974,
+      "name": "ex-RUSTEC"
+    }
+  ],
+  "probs": [
+    55,
+    45
+  ]
+}
