@@ -1,0 +1,21 @@
+{
+  "matchId": 1867089,
+  "game": "dota2",
+  "createdAt": "2026-12-13T12:25:51.169Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139664,
+      "name": "Legends Gaming"
+    },
+    {
+      "id": 139662,
+      "name": "V"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
