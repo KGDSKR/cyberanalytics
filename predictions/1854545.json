@@ -1,0 +1,21 @@
+{
+  "matchId": 1854545,
+  "game": "cs2",
+  "createdAt": "2026-12-13T08:05:17.765Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135474,
+      "name": "Fire Flux Esports"
+    },
+    {
+      "id": 138812,
+      "name": "Noir Verse"
+    }
+  ],
+  "probs": [
+    49,
+    51
+  ]
+}
