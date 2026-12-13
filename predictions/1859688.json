@@ -1,0 +1,21 @@
+{
+  "matchId": 1859688,
+  "game": "dota2",
+  "createdAt": "2026-12-13T13:55:24.048Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139124,
+      "name": "Team Synapse"
+    },
+    {
+      "id": 139664,
+      "name": "Legends Gaming"
+    }
+  ],
+  "probs": [
+    70,
+    30
+  ]
+}
