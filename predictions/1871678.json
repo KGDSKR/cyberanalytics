@@ -1,0 +1,21 @@
+{
+  "matchId": 1871678,
+  "game": "cs2",
+  "createdAt": "2026-12-13T19:05:50.729Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139752,
+      "name": "PAPAGAIO"
+    },
+    {
+      "id": 139753,
+      "name": " Villa San Carlos Team"
+    }
+  ],
+  "probs": [
+    50,
+    50
+  ]
+}
