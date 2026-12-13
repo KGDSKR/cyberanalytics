@@ -1,0 +1,21 @@
+{
+  "matchId": 1859689,
+  "game": "dota2",
+  "createdAt": "2026-12-13T15:05:59.098Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138442,
+      "name": "MODUS"
+    },
+    {
+      "id": 128357,
+      "name": "PuckChamp"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
