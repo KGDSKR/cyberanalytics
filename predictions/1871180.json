@@ -1,0 +1,21 @@
+{
+  "matchId": 1871180,
+  "game": "cs2",
+  "createdAt": "2026-12-14T17:56:30.294Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 136516,
+      "name": "BASEMENT BOYS"
+    },
+    {
+      "id": 129440,
+      "name": "Metizport"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
