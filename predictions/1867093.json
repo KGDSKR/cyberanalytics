@@ -1,0 +1,21 @@
+{
+  "matchId": 1867093,
+  "game": "dota2",
+  "createdAt": "2026-12-14T16:36:34.389Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 139600,
+      "name": "Red John"
+    },
+    {
+      "id": 139124,
+      "name": "Team Synapse"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
