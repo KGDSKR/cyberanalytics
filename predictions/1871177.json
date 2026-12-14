@@ -1,0 +1,21 @@
+{
+  "matchId": 1871177,
+  "game": "cs2",
+  "createdAt": "2026-12-14T13:46:56.225Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138976,
+      "name": "WBT Academy"
+    },
+    {
+      "id": 139685,
+      "name": "Spectre Esports"
+    }
+  ],
+  "probs": [
+    70,
+    30
+  ]
+}
