@@ -1,0 +1,21 @@
+{
+  "matchId": 1872319,
+  "game": "dota2",
+  "createdAt": "2026-12-14T10:07:24.992Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 1948,
+      "name": "Level UP"
+    },
+    {
+      "id": 135855,
+      "name": "4Pirates"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
