@@ -1,0 +1,21 @@
+{
+  "matchId": 1871175,
+  "game": "cs2",
+  "createdAt": "2026-12-14T14:20:17.548Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137289,
+      "name": "Team Nemesis"
+    },
+    {
+      "id": 139343,
+      "name": "Sökerorg"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
