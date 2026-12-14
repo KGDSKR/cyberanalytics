@@ -1,0 +1,21 @@
+{
+  "matchId": 1871174,
+  "game": "cs2",
+  "createdAt": "2026-12-14T15:46:23.732Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 129440,
+      "name": "Metizport"
+    },
+    {
+      "id": 135474,
+      "name": "Fire Flux Esports"
+    }
+  ],
+  "probs": [
+    35,
+    65
+  ]
+}
