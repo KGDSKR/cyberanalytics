@@ -1,0 +1,21 @@
+{
+  "matchId": 1859706,
+  "game": "dota2",
+  "createdAt": "2026-12-14T09:09:11.524Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 129891,
+      "name": "InterActive Philippines"
+    },
+    {
+      "id": 139600,
+      "name": "Red John"
+    }
+  ],
+  "probs": [
+    44,
+    56
+  ]
+}
