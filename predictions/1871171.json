@@ -1,0 +1,21 @@
+{
+  "matchId": 1871171,
+  "game": "cs2",
+  "createdAt": "2026-12-14T14:17:29.679Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 3217,
+      "name": "fnatic"
+    },
+    {
+      "id": 139703,
+      "name": "VELQOR"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
