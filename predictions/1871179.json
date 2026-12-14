@@ -1,0 +1,21 @@
+{
+  "matchId": 1871179,
+  "game": "cs2",
+  "createdAt": "2026-12-14T18:16:02.508Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 3217,
+      "name": "fnatic"
+    },
+    {
+      "id": 138660,
+      "name": "WRAITH PCIFIC"
+    }
+  ],
+  "probs": [
+    54,
+    46
+  ]
+}
