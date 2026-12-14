@@ -1,0 +1,21 @@
+{
+  "matchId": 1868379,
+  "game": "cs2",
+  "createdAt": "2026-12-14T16:46:46.756Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139741,
+      "name": "KOMANDA"
+    },
+    {
+      "id": 138835,
+      "name": "LEO"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
