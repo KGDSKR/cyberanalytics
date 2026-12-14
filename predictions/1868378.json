@@ -1,0 +1,21 @@
+{
+  "matchId": 1868378,
+  "game": "cs2",
+  "createdAt": "2026-12-14T17:15:39.730Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 132795,
+      "name": "INFURITY Gaming"
+    },
+    {
+      "id": 130152,
+      "name": "Þór"
+    }
+  ],
+  "probs": [
+    72,
+    28
+  ]
+}
