@@ -1,0 +1,21 @@
+{
+  "matchId": 1868382,
+  "game": "cs2",
+  "createdAt": "2026-12-14T19:06:27.410Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 132795,
+      "name": "INFURITY Gaming"
+    },
+    {
+      "id": 139741,
+      "name": "KOMANDA"
+    }
+  ],
+  "probs": [
+    56,
+    44
+  ]
+}
