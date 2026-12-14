@@ -1,0 +1,21 @@
+{
+  "matchId": 1854550,
+  "game": "cs2",
+  "createdAt": "2026-12-14T11:06:21.645Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 126491,
+      "name": "NAVI Junior"
+    },
+    {
+      "id": 136846,
+      "name": "Prestige"
+    }
+  ],
+  "probs": [
+    75,
+    25
+  ]
+}
