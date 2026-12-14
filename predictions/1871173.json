@@ -1,0 +1,21 @@
+{
+  "matchId": 1871173,
+  "game": "cs2",
+  "createdAt": "2026-12-14T16:16:58.978Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 136516,
+      "name": "BASEMENT BOYS"
+    },
+    {
+      "id": 129160,
+      "name": "MOUZ NXT"
+    }
+  ],
+  "probs": [
+    55,
+    45
+  ]
+}
