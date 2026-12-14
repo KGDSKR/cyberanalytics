@@ -1,0 +1,21 @@
+{
+  "matchId": 1872321,
+  "game": "dota2",
+  "createdAt": "2026-12-14T17:16:11.237Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139755,
+      "name": "7Hope eSports"
+    },
+    {
+      "id": 1948,
+      "name": "Level UP"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
