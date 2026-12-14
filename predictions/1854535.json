@@ -1,0 +1,21 @@
+{
+  "matchId": 1854535,
+  "game": "cs2",
+  "createdAt": "2026-12-14T08:07:17.265Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139685,
+      "name": "Spectre Esports"
+    },
+    {
+      "id": 139491,
+      "name": "Lunacy Team"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
