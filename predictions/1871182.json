@@ -1,0 +1,21 @@
+{
+  "matchId": 1871182,
+  "game": "cs2",
+  "createdAt": "2026-12-14T18:47:34.015Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138101,
+      "name": "Inner Circle Academy"
+    },
+    {
+      "id": 137289,
+      "name": "Team Nemesis"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
