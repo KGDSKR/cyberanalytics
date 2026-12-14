@@ -1,0 +1,21 @@
+{
+  "matchId": 1871172,
+  "game": "cs2",
+  "createdAt": "2026-12-14T14:36:50.514Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 138660,
+      "name": "WRAITH PCIFIC"
+    },
+    {
+      "id": 139443,
+      "name": "XMETA"
+    }
+  ],
+  "probs": [
+    46,
+    54
+  ]
+}
