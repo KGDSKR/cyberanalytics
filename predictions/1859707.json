@@ -1,0 +1,21 @@
+{
+  "matchId": 1859707,
+  "game": "dota2",
+  "createdAt": "2026-12-14T16:55:41.408Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139757,
+      "name": "CasinOK"
+    },
+    {
+      "id": 137417,
+      "name": "Inner Circle x Insanity"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
