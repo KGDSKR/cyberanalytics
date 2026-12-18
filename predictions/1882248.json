@@ -1,0 +1,21 @@
+{
+  "matchId": 1882248,
+  "game": "dota2",
+  "createdAt": "2026-12-18T21:12:58.620Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 139796,
+      "name": "Avice Team"
+    },
+    {
+      "id": 139794,
+      "name": "Lizok_ssk Team"
+    }
+  ],
+  "probs": [
+    98,
+    2
+  ]
+}
