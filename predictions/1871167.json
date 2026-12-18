@@ -1,0 +1,21 @@
+{
+  "matchId": 1871167,
+  "game": "cs2",
+  "createdAt": "2026-12-18T22:35:50.555Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 138988,
+      "name": "DENDELE CS"
+    },
+    {
+      "id": 139449,
+      "name": "BARCA"
+    }
+  ],
+  "probs": [
+    66,
+    34
+  ]
+}
