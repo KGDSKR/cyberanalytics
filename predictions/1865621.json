@@ -1,0 +1,21 @@
+{
+  "matchId": 1865621,
+  "game": "cs2",
+  "createdAt": "2026-12-18T21:18:38.273Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 138976,
+      "name": "WBT Academy"
+    },
+    {
+      "id": 126738,
+      "name": "SAW"
+    }
+  ],
+  "probs": [
+    37,
+    63
+  ]
+}
