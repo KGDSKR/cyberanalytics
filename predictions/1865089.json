@@ -1,0 +1,21 @@
+{
+  "matchId": 1865089,
+  "game": "cs2",
+  "createdAt": "2026-12-18T21:29:47.887Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 133725,
+      "name": "Alliance"
+    },
+    {
+      "id": 131189,
+      "name": "EYEBALLERS"
+    }
+  ],
+  "probs": [
+    82,
+    18
+  ]
+}
