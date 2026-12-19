@@ -1,0 +1,21 @@
+{
+  "matchId": 1868396,
+  "game": "cs2",
+  "createdAt": "2026-12-19T21:05:49.684Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 125774,
+      "name": "HAVU"
+    },
+    {
+      "id": 132795,
+      "name": "INFURITY Gaming"
+    }
+  ],
+  "probs": [
+    81,
+    19
+  ]
+}
