@@ -1,0 +1,21 @@
+{
+  "matchId": 1871770,
+  "game": "cs2",
+  "createdAt": "2026-12-19T20:55:11.955Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 135468,
+      "name": "ShindeN"
+    },
+    {
+      "id": 139752,
+      "name": "PAPAGAIO"
+    }
+  ],
+  "probs": [
+    76,
+    24
+  ]
+}
