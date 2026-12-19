@@ -1,0 +1,21 @@
+{
+  "matchId": 1865622,
+  "game": "cs2",
+  "createdAt": "2026-12-19T16:55:13.697Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 126738,
+      "name": "SAW"
+    },
+    {
+      "id": 126694,
+      "name": "BIG Academy"
+    }
+  ],
+  "probs": [
+    78,
+    22
+  ]
+}
