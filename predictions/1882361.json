@@ -1,0 +1,21 @@
+{
+  "matchId": 1882361,
+  "game": "cs2",
+  "createdAt": "2026-12-19T17:15:55.406Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 139800,
+      "name": "Team chopper"
+    },
+    {
+      "id": 137747,
+      "name": "Team Shadowkek"
+    }
+  ],
+  "probs": [
+    70,
+    30
+  ]
+}
