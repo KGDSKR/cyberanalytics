@@ -1,0 +1,21 @@
+{
+  "matchId": 1871769,
+  "game": "cs2",
+  "createdAt": "2026-12-19T17:35:13.568Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 126709,
+      "name": "9z"
+    },
+    {
+      "id": 139754,
+      "name": "LA FALCONETA"
+    }
+  ],
+  "probs": [
+    88,
+    12
+  ]
+}
