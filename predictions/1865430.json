@@ -1,0 +1,21 @@
+{
+  "matchId": 1865430,
+  "game": "cs2",
+  "createdAt": "2026-12-19T13:25:51.420Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 129381,
+      "name": "B8"
+    },
+    {
+      "id": 130569,
+      "name": "HOTU"
+    }
+  ],
+  "probs": [
+    36,
+    64
+  ]
+}
