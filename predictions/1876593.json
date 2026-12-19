@@ -1,0 +1,21 @@
+{
+  "matchId": 1876593,
+  "game": "dota2",
+  "createdAt": "2026-12-19T16:55:46.004Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137540,
+      "name": "Spirit Academy"
+    },
+    {
+      "id": 128357,
+      "name": "PuckChamp"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
