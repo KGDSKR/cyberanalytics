@@ -1,0 +1,21 @@
+{
+  "matchId": 1877802,
+  "game": "cs2",
+  "createdAt": "2026-12-19T01:35:41.278Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139790,
+      "name": " ex-Overtake"
+    },
+    {
+      "id": 139550,
+      "name": "feet67"
+    }
+  ],
+  "probs": [
+    46,
+    54
+  ]
+}
