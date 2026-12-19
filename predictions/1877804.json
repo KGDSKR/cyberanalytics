@@ -1,0 +1,21 @@
+{
+  "matchId": 1877804,
+  "game": "cs2",
+  "createdAt": "2026-12-19T00:35:13.384Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 132366,
+      "name": "LAG Gaming"
+    },
+    {
+      "id": 139793,
+      "name": "kairo"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
