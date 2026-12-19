@@ -1,0 +1,21 @@
+{
+  "matchId": 1865431,
+  "game": "cs2",
+  "createdAt": "2026-12-19T20:25:39.763Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 129381,
+      "name": "B8"
+    },
+    {
+      "id": 138841,
+      "name": "WBT"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
