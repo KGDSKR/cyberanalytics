@@ -1,0 +1,21 @@
+{
+  "matchId": 1877801,
+  "game": "cs2",
+  "createdAt": "2026-12-19T02:05:39.058Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 136318,
+      "name": "Marsborne"
+    },
+    {
+      "id": 3431,
+      "name": "Swole Patrol"
+    }
+  ],
+  "probs": [
+    72,
+    28
+  ]
+}
