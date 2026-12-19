@@ -1,0 +1,21 @@
+{
+  "matchId": 1881108,
+  "game": "cs2",
+  "createdAt": "2026-12-19T05:15:48.157Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137154,
+      "name": "Lithuania"
+    },
+    {
+      "id": 133524,
+      "name": "Romania"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
