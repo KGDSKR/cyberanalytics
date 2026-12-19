@@ -1,0 +1,21 @@
+{
+  "matchId": 1865418,
+  "game": "cs2",
+  "createdAt": "2026-12-19T15:46:00.257Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 136497,
+      "name": "Inner Circle Esports"
+    },
+    {
+      "id": 3246,
+      "name": "Heroic"
+    }
+  ],
+  "probs": [
+    30,
+    70
+  ]
+}
