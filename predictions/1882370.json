@@ -1,0 +1,21 @@
+{
+  "matchId": 1882370,
+  "game": "cs2",
+  "createdAt": "2026-12-19T14:35:54.187Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137748,
+      "name": "Team StRoGo"
+    },
+    {
+      "id": 139798,
+      "name": "Team Solo"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
