@@ -1,0 +1,21 @@
+{
+  "matchId": 1876559,
+  "game": "cs2",
+  "createdAt": "2026-12-19T04:45:42.863Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135177,
+      "name": "BC.Game Esports"
+    },
+    {
+      "id": 139422,
+      "name": "6yuBoJlbl"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
