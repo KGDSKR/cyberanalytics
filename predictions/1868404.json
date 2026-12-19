@@ -1,0 +1,21 @@
+{
+  "matchId": 1868404,
+  "game": "cs2",
+  "createdAt": "2026-12-19T11:45:13.155Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138281,
+      "name": "Passion Academy"
+    },
+    {
+      "id": 137953,
+      "name": "Fortress"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
