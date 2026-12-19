@@ -1,0 +1,21 @@
+{
+  "matchId": 1865090,
+  "game": "cs2",
+  "createdAt": "2026-12-19T18:05:48.413Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 134188,
+      "name": "Johnny Speeds"
+    },
+    {
+      "id": 133725,
+      "name": "Alliance"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
