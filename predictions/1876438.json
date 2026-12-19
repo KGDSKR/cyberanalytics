@@ -1,0 +1,21 @@
+{
+  "matchId": 1876438,
+  "game": "dota2",
+  "createdAt": "2026-12-19T03:05:08.850Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 133548,
+      "name": "Mongolia"
+    },
+    {
+      "id": 135260,
+      "name": "Belarus"
+    }
+  ],
+  "probs": [
+    54,
+    46
+  ]
+}
