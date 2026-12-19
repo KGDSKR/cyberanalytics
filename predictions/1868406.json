@@ -1,0 +1,21 @@
+{
+  "matchId": 1868406,
+  "game": "cs2",
+  "createdAt": "2026-12-19T14:45:41.098Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139249,
+      "name": "WIMOK"
+    },
+    {
+      "id": 139738,
+      "name": "BALU TEAM"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
