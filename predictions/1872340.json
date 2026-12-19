@@ -1,0 +1,21 @@
+{
+  "matchId": 1872340,
+  "game": "dota2",
+  "createdAt": "2026-12-19T15:25:58.844Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 1931,
+      "name": "Yellow Submarine"
+    },
+    {
+      "id": 129880,
+      "name": "Monaspa"
+    }
+  ],
+  "probs": [
+    47,
+    53
+  ]
+}
