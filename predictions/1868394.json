@@ -1,0 +1,21 @@
+{
+  "matchId": 1868394,
+  "game": "cs2",
+  "createdAt": "2026-12-19T14:25:51.544Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 125774,
+      "name": "HAVU"
+    },
+    {
+      "id": 127911,
+      "name": "MASONIC"
+    }
+  ],
+  "probs": [
+    35,
+    65
+  ]
+}
