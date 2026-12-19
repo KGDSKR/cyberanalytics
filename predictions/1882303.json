@@ -1,0 +1,21 @@
+{
+  "matchId": 1882303,
+  "game": "cs2",
+  "createdAt": "2026-12-19T17:15:23.014Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 139685,
+      "name": "Spectre Esports"
+    },
+    {
+      "id": 132795,
+      "name": "INFURITY Gaming"
+    }
+  ],
+  "probs": [
+    22,
+    78
+  ]
+}
