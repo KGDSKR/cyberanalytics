@@ -1,0 +1,21 @@
+{
+  "matchId": 1873592,
+  "game": "cs2",
+  "createdAt": "2026-12-19T21:25:18.439Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139625,
+      "name": "ENCELADE"
+    },
+    {
+      "id": 136059,
+      "name": "POOHANK"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
