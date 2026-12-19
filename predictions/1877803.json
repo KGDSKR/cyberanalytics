@@ -1,0 +1,21 @@
+{
+  "matchId": 1877803,
+  "game": "cs2",
+  "createdAt": "2026-12-19T00:35:45.558Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139280,
+      "name": "EXODIA"
+    },
+    {
+      "id": 138044,
+      "name": "FarmVille"
+    }
+  ],
+  "probs": [
+    20,
+    80
+  ]
+}
