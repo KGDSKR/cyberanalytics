@@ -1,0 +1,21 @@
+{
+  "matchId": 1882249,
+  "game": "dota2",
+  "createdAt": "2026-12-19T14:25:16.496Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 136962,
+      "name": "Stray Team"
+    },
+    {
+      "id": 139794,
+      "name": "Lizok_ssk Team"
+    }
+  ],
+  "probs": [
+    92,
+    8
+  ]
+}
