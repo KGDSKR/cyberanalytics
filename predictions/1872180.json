@@ -1,0 +1,21 @@
+{
+  "matchId": 1872180,
+  "game": "dota2",
+  "createdAt": "2026-12-19T05:05:41.485Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 128329,
+      "name": "Xtreme Gaming"
+    },
+    {
+      "id": 139694,
+      "name": "Yakult Brothers.QuestionMark"
+    }
+  ],
+  "probs": [
+    67,
+    33
+  ]
+}
