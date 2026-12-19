@@ -1,0 +1,21 @@
+{
+  "matchId": 1872187,
+  "game": "dota2",
+  "createdAt": "2026-12-19T11:15:48.392Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139694,
+      "name": "Yakult Brothers.QuestionMark"
+    },
+    {
+      "id": 139152,
+      "name": "Novus Gaming"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
