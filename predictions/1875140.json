@@ -1,0 +1,21 @@
+{
+  "matchId": 1875140,
+  "game": "cs2",
+  "createdAt": "2026-12-19T19:25:35.656Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 138897,
+      "name": "TrafficPills Esports"
+    },
+    {
+      "id": 139353,
+      "name": "TTG Esports"
+    }
+  ],
+  "probs": [
+    19,
+    81
+  ]
+}
