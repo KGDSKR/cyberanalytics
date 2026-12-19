@@ -1,0 +1,21 @@
+{
+  "matchId": 1883265,
+  "game": "cs2",
+  "createdAt": "2026-12-19T18:45:27.155Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139806,
+      "name": "KORVAX"
+    },
+    {
+      "id": 137876,
+      "name": "GRINGOS"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
