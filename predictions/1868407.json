@@ -1,0 +1,21 @@
+{
+  "matchId": 1868407,
+  "game": "cs2",
+  "createdAt": "2026-12-20T08:13:22.002Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139741,
+      "name": "KOMANDA"
+    },
+    {
+      "id": 139738,
+      "name": "BALU TEAM"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
