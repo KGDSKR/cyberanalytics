@@ -1,0 +1,21 @@
+{
+  "matchId": 1876568,
+  "game": "cs2",
+  "createdAt": "2026-12-20T10:55:56.504Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 3248,
+      "name": "TYLOO"
+    },
+    {
+      "id": 135177,
+      "name": "BC.Game Esports"
+    }
+  ],
+  "probs": [
+    35,
+    65
+  ]
+}
