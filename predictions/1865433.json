@@ -1,0 +1,21 @@
+{
+  "matchId": 1865433,
+  "game": "cs2",
+  "createdAt": "2026-12-20T19:25:15.742Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 3246,
+      "name": "Heroic"
+    },
+    {
+      "id": 129381,
+      "name": "B8"
+    }
+  ],
+  "probs": [
+    83,
+    17
+  ]
+}
