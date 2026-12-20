@@ -1,0 +1,21 @@
+{
+  "matchId": 1885170,
+  "game": "dota2",
+  "createdAt": "2026-12-20T16:36:00.292Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 138719,
+      "name": "Daxak Club"
+    },
+    {
+      "id": 139811,
+      "name": "Koma Club"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
