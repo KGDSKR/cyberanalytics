@@ -1,0 +1,21 @@
+{
+  "matchId": 1872190,
+  "game": "dota2",
+  "createdAt": "2026-12-20T08:12:27.399Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135697,
+      "name": "Yakult Brothers"
+    },
+    {
+      "id": 138494,
+      "name": "Team Resilience"
+    }
+  ],
+  "probs": [
+    33,
+    67
+  ]
+}
