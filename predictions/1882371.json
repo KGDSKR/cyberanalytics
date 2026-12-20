@@ -1,0 +1,21 @@
+{
+  "matchId": 1882371,
+  "game": "cs2",
+  "createdAt": "2026-12-20T19:25:52.222Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 137745,
+      "name": "Team OverDrive"
+    },
+    {
+      "id": 137748,
+      "name": "Team StRoGo"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
