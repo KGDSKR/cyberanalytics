@@ -1,0 +1,21 @@
+{
+  "matchId": 1872189,
+  "game": "dota2",
+  "createdAt": "2026-12-20T08:22:33.586Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139694,
+      "name": "Yakult Brothers.QuestionMark"
+    },
+    {
+      "id": 137428,
+      "name": "Cloud Rising"
+    }
+  ],
+  "probs": [
+    67,
+    33
+  ]
+}
