@@ -1,0 +1,21 @@
+{
+  "matchId": 1856466,
+  "game": "cs2",
+  "createdAt": "2026-12-20T12:05:51.659Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 126491,
+      "name": "NAVI Junior"
+    },
+    {
+      "id": 130570,
+      "name": "QUAZAR"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
