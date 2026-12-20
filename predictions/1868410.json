@@ -1,0 +1,21 @@
+{
+  "matchId": 1868410,
+  "game": "cs2",
+  "createdAt": "2026-12-20T11:35:51.175Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 131552,
+      "name": "The Chosen Few"
+    },
+    {
+      "id": 139699,
+      "name": "THE GRIT"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
