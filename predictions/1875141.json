@@ -1,0 +1,21 @@
+{
+  "matchId": 1875141,
+  "game": "cs2",
+  "createdAt": "2026-12-20T19:45:57.413Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137508,
+      "name": "Falcons Force"
+    },
+    {
+      "id": 139353,
+      "name": "TTG Esports"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
