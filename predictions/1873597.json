@@ -1,0 +1,21 @@
+{
+  "matchId": 1873597,
+  "game": "cs2",
+  "createdAt": "2026-12-20T19:55:57.942Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 138729,
+      "name": "DNK"
+    },
+    {
+      "id": 139621,
+      "name": "Haze"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
