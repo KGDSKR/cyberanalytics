@@ -1,0 +1,21 @@
+{
+  "matchId": 1865432,
+  "game": "cs2",
+  "createdAt": "2026-12-20T14:26:03.995Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 136497,
+      "name": "Inner Circle Esports"
+    },
+    {
+      "id": 129381,
+      "name": "B8"
+    }
+  ],
+  "probs": [
+    43,
+    57
+  ]
+}
