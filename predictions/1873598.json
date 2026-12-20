@@ -1,0 +1,21 @@
+{
+  "matchId": 1873598,
+  "game": "cs2",
+  "createdAt": "2026-12-20T21:56:00.339Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137953,
+      "name": "Fortress"
+    },
+    {
+      "id": 139625,
+      "name": "ENCELADE"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
