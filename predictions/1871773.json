@@ -1,0 +1,21 @@
+{
+  "matchId": 1871773,
+  "game": "cs2",
+  "createdAt": "2026-12-20T21:05:38.790Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 126709,
+      "name": "9z"
+    },
+    {
+      "id": 139752,
+      "name": "PAPAGAIO"
+    }
+  ],
+  "probs": [
+    88,
+    12
+  ]
+}
