@@ -1,0 +1,21 @@
+{
+  "matchId": 1856464,
+  "game": "cs2",
+  "createdAt": "2026-12-20T09:05:50.128Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 136560,
+      "name": "Phantom"
+    },
+    {
+      "id": 139332,
+      "name": "Glitch Agency"
+    }
+  ],
+  "probs": [
+    22,
+    78
+  ]
+}
