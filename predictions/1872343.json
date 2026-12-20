@@ -1,0 +1,21 @@
+{
+  "matchId": 1872343,
+  "game": "dota2",
+  "createdAt": "2026-12-20T12:26:03.453Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139755,
+      "name": "7Hope eSports"
+    },
+    {
+      "id": 139808,
+      "name": "ggsel"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
