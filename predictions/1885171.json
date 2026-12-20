@@ -1,0 +1,21 @@
+{
+  "matchId": 1885171,
+  "game": "dota2",
+  "createdAt": "2026-12-20T20:15:46.500Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139811,
+      "name": "Koma Club"
+    },
+    {
+      "id": 138720,
+      "name": "Rostik999 Club"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
