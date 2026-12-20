@@ -1,0 +1,21 @@
+{
+  "matchId": 1876567,
+  "game": "cs2",
+  "createdAt": "2026-12-20T08:07:38.680Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 134746,
+      "name": "FlyQuest"
+    },
+    {
+      "id": 135177,
+      "name": "BC.Game Esports"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
