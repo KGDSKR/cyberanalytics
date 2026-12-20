@@ -1,0 +1,21 @@
+{
+  "matchId": 1885160,
+  "game": "dota2",
+  "createdAt": "2026-12-20T11:06:11.596Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 138721,
+      "name": "Rostikfacekid Club"
+    },
+    {
+      "id": 138727,
+      "name": "Stariy Bog Club"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
