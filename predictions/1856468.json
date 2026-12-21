@@ -1,0 +1,21 @@
+{
+  "matchId": 1856468,
+  "game": "cs2",
+  "createdAt": "2026-12-21T11:15:56.729Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139332,
+      "name": "Glitch Agency"
+    },
+    {
+      "id": 126491,
+      "name": "NAVI Junior"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
