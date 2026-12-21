@@ -1,0 +1,21 @@
+{
+  "matchId": 1885227,
+  "game": "cs2",
+  "createdAt": "2026-12-21T08:05:36.458Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139500,
+      "name": "Bad Beavers"
+    },
+    {
+      "id": 131552,
+      "name": "The Chosen Few"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
