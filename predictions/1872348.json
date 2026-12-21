@@ -1,0 +1,21 @@
+{
+  "matchId": 1872348,
+  "game": "dota2",
+  "createdAt": "2026-12-21T14:46:43.870Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 1931,
+      "name": "Yellow Submarine"
+    },
+    {
+      "id": 139755,
+      "name": "7Hope eSports"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
