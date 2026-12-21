@@ -1,0 +1,21 @@
+{
+  "matchId": 1856467,
+  "game": "cs2",
+  "createdAt": "2026-12-21T08:06:31.660Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139200,
+      "name": "Nice Try"
+    },
+    {
+      "id": 135474,
+      "name": "Fire Flux Esports"
+    }
+  ],
+  "probs": [
+    52,
+    48
+  ]
+}
