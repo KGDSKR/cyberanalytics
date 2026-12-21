@@ -1,0 +1,21 @@
+{
+  "matchId": 1872346,
+  "game": "dota2",
+  "createdAt": "2026-12-21T08:04:32.871Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 129880,
+      "name": "Monaspa"
+    },
+    {
+      "id": 1948,
+      "name": "Level UP"
+    }
+  ],
+  "probs": [
+    55,
+    45
+  ]
+}
