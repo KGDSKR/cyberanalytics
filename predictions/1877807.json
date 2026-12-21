@@ -1,0 +1,21 @@
+{
+  "matchId": 1877807,
+  "game": "cs2",
+  "createdAt": "2026-12-21T01:53:25.486Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 136318,
+      "name": "Marsborne"
+    },
+    {
+      "id": 138044,
+      "name": "FarmVille"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
