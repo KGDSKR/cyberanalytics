@@ -1,0 +1,21 @@
+{
+  "matchId": 1882373,
+  "game": "cs2",
+  "createdAt": "2026-12-21T15:36:14.125Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137745,
+      "name": "Team OverDrive"
+    },
+    {
+      "id": 138880,
+      "name": "Team Aunkere"
+    }
+  ],
+  "probs": [
+    43,
+    57
+  ]
+}
