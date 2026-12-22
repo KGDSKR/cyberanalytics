@@ -1,0 +1,21 @@
+{
+  "matchId": 1885033,
+  "game": "dota2",
+  "createdAt": "2026-12-22T18:46:02.406Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137540,
+      "name": "Spirit Academy"
+    },
+    {
+      "id": 139809,
+      "name": "Pandilo Brothers"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
