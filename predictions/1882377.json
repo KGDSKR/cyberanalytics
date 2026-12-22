@@ -1,0 +1,21 @@
+{
+  "matchId": 1882377,
+  "game": "cs2",
+  "createdAt": "2026-12-22T15:17:18.558Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137745,
+      "name": "Team OverDrive"
+    },
+    {
+      "id": 137747,
+      "name": "Team Shadowkek"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
