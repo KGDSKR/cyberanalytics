@@ -1,0 +1,21 @@
+{
+  "matchId": 1876599,
+  "game": "dota2",
+  "createdAt": "2026-12-22T13:36:00.869Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 138442,
+      "name": "MODUS"
+    },
+    {
+      "id": 134208,
+      "name": "Kalmychata"
+    }
+  ],
+  "probs": [
+    67,
+    33
+  ]
+}
