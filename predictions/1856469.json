@@ -1,0 +1,21 @@
+{
+  "matchId": 1856469,
+  "game": "cs2",
+  "createdAt": "2026-12-22T08:05:20.998Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139200,
+      "name": "Nice Try"
+    },
+    {
+      "id": 139332,
+      "name": "Glitch Agency"
+    }
+  ],
+  "probs": [
+    27,
+    73
+  ]
+}
