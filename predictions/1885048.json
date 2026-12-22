@@ -1,0 +1,21 @@
+{
+  "matchId": 1885048,
+  "game": "dota2",
+  "createdAt": "2026-12-22T11:18:48.824Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139814,
+      "name": "Eclipse"
+    },
+    {
+      "id": 139662,
+      "name": "V"
+    }
+  ],
+  "probs": [
+    32,
+    68
+  ]
+}
