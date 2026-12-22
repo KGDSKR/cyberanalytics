@@ -1,0 +1,21 @@
+{
+  "matchId": 1885049,
+  "game": "dota2",
+  "createdAt": "2026-12-22T15:26:36.395Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 129222,
+      "name": "potn9ki"
+    },
+    {
+      "id": 139662,
+      "name": "V"
+    }
+  ],
+  "probs": [
+    30,
+    70
+  ]
+}
