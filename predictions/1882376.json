@@ -1,0 +1,21 @@
+{
+  "matchId": 1882376,
+  "game": "cs2",
+  "createdAt": "2026-12-22T11:06:23.017Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139800,
+      "name": "Team chopper"
+    },
+    {
+      "id": 138880,
+      "name": "Team Aunkere"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
