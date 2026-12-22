@@ -1,0 +1,21 @@
+{
+  "matchId": 1872352,
+  "game": "dota2",
+  "createdAt": "2026-12-22T13:25:49.745Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 1931,
+      "name": "Yellow Submarine"
+    },
+    {
+      "id": 137540,
+      "name": "Spirit Academy"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
