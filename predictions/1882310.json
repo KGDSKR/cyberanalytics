@@ -1,0 +1,21 @@
+{
+  "matchId": 1882310,
+  "game": "dota2",
+  "createdAt": "2026-12-22T11:36:21.652Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 136962,
+      "name": "Stray Team"
+    },
+    {
+      "id": 139796,
+      "name": "Avice Team"
+    }
+  ],
+  "probs": [
+    37,
+    63
+  ]
+}
