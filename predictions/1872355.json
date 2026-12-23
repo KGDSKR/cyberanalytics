@@ -1,0 +1,21 @@
+{
+  "matchId": 1872355,
+  "game": "dota2",
+  "createdAt": "2026-12-23T12:05:28.639Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 1948,
+      "name": "Level UP"
+    },
+    {
+      "id": 139808,
+      "name": "ggsel"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
