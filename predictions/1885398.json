@@ -1,0 +1,21 @@
+{
+  "matchId": 1885398,
+  "game": "cs2",
+  "createdAt": "2026-12-23T05:13:55.489Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135915,
+      "name": "DEPO"
+    },
+    {
+      "id": 139119,
+      "name": "Chaos Enforcers"
+    }
+  ],
+  "probs": [
+    25,
+    75
+  ]
+}
