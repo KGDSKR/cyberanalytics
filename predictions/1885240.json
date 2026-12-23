@@ -1,0 +1,21 @@
+{
+  "matchId": 1885240,
+  "game": "cs2",
+  "createdAt": "2026-12-23T10:18:12.449Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:0",
+  "teams": [
+    {
+      "id": 131552,
+      "name": "The Chosen Few"
+    },
+    {
+      "id": 137953,
+      "name": "Fortress"
+    }
+  ],
+  "probs": [
+    82,
+    18
+  ]
+}
