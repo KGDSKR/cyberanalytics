@@ -1,0 +1,21 @@
+{
+  "matchId": 1885397,
+  "game": "cs2",
+  "createdAt": "2026-12-23T11:55:17.203Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:1",
+  "teams": [
+    {
+      "id": 138729,
+      "name": "DNK"
+    },
+    {
+      "id": 139812,
+      "name": "Elimai Esports"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
