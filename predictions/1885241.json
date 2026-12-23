@@ -1,0 +1,21 @@
+{
+  "matchId": 1885241,
+  "game": "cs2",
+  "createdAt": "2026-12-23T11:55:49.803Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139739,
+      "name": "VOIT"
+    },
+    {
+      "id": 137951,
+      "name": "Invicta"
+    }
+  ],
+  "probs": [
+    57,
+    43
+  ]
+}
