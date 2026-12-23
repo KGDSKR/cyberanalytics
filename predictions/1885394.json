@@ -1,0 +1,21 @@
+{
+  "matchId": 1885394,
+  "game": "cs2",
+  "createdAt": "2026-12-23T07:03:49.877Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139813,
+      "name": " alienn academy"
+    },
+    {
+      "id": 138729,
+      "name": "DNK"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
