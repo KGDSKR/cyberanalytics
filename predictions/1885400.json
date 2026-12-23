@@ -1,0 +1,21 @@
+{
+  "matchId": 1885400,
+  "game": "cs2",
+  "createdAt": "2026-12-23T08:08:46.190Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135915,
+      "name": "DEPO"
+    },
+    {
+      "id": 139245,
+      "name": "Young27"
+    }
+  ],
+  "probs": [
+    30,
+    70
+  ]
+}
