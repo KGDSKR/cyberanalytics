@@ -1,0 +1,21 @@
+{
+  "matchId": 1885040,
+  "game": "dota2",
+  "createdAt": "2026-12-23T12:06:04.643Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 136531,
+      "name": "Team Lynx"
+    },
+    {
+      "id": 139664,
+      "name": "Legends Gaming"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
