@@ -1,0 +1,21 @@
+{
+  "matchId": 1882381,
+  "game": "cs2",
+  "createdAt": "2026-12-23T18:15:49.805Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139799,
+      "name": "Team VladRagovsky"
+    },
+    {
+      "id": 139800,
+      "name": "Team chopper"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
