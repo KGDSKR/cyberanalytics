@@ -1,0 +1,21 @@
+{
+  "matchId": 1885402,
+  "game": "cs2",
+  "createdAt": "2026-12-23T12:36:40.709Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 135915,
+      "name": "DEPO"
+    },
+    {
+      "id": 135497,
+      "name": "WW Team"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
