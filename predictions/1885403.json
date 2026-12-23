@@ -1,0 +1,21 @@
+{
+  "matchId": 1885403,
+  "game": "cs2",
+  "createdAt": "2026-12-23T14:36:10.638Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139245,
+      "name": "Young27"
+    },
+    {
+      "id": 139812,
+      "name": "Elimai Esports"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
