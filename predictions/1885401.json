@@ -1,0 +1,21 @@
+{
+  "matchId": 1885401,
+  "game": "cs2",
+  "createdAt": "2026-12-23T08:07:24.397Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139119,
+      "name": "Chaos Enforcers"
+    },
+    {
+      "id": 135497,
+      "name": "WW Team"
+    }
+  ],
+  "probs": [
+    54,
+    46
+  ]
+}
