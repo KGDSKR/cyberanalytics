@@ -1,0 +1,21 @@
+{
+  "matchId": 1885396,
+  "game": "cs2",
+  "createdAt": "2026-12-23T08:04:06.064Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139812,
+      "name": "Elimai Esports"
+    },
+    {
+      "id": 139813,
+      "name": " alienn academy"
+    }
+  ],
+  "probs": [
+    53,
+    47
+  ]
+}
