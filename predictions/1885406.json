@@ -1,0 +1,21 @@
+{
+  "matchId": 1885406,
+  "game": "cs2",
+  "createdAt": "2026-12-24T08:05:37.190Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139812,
+      "name": "Elimai Esports"
+    },
+    {
+      "id": 135497,
+      "name": "WW Team"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
