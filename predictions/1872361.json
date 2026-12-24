@@ -1,0 +1,21 @@
+{
+  "matchId": 1872361,
+  "game": "dota2",
+  "createdAt": "2026-12-24T17:06:12.603Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135854,
+      "name": "Zero Tenacity"
+    },
+    {
+      "id": 139664,
+      "name": "Legends Gaming"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
