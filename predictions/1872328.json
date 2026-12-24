@@ -1,0 +1,21 @@
+{
+  "matchId": 1872328,
+  "game": "dota2",
+  "createdAt": "2026-12-24T15:45:50.251Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 1931,
+      "name": "Yellow Submarine"
+    },
+    {
+      "id": 1948,
+      "name": "Level UP"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
