@@ -1,0 +1,21 @@
+{
+  "matchId": 1885053,
+  "game": "dota2",
+  "createdAt": "2026-12-24T18:15:50.225Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139814,
+      "name": "Eclipse"
+    },
+    {
+      "id": 139663,
+      "name": "Troll Division"
+    }
+  ],
+  "probs": [
+    37,
+    63
+  ]
+}
