@@ -1,0 +1,21 @@
+{
+  "matchId": 1876605,
+  "game": "dota2",
+  "createdAt": "2026-12-24T16:26:16.626Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139517,
+      "name": "Froglings"
+    },
+    {
+      "id": 134208,
+      "name": "Kalmychata"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
