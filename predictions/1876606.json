@@ -1,0 +1,21 @@
+{
+  "matchId": 1876606,
+  "game": "dota2",
+  "createdAt": "2026-12-24T19:06:03.380Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 1699,
+      "name": "Natus Vincere"
+    },
+    {
+      "id": 139339,
+      "name": "CyberHero"
+    }
+  ],
+  "probs": [
+    25,
+    75
+  ]
+}
