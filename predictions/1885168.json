@@ -1,0 +1,21 @@
+{
+  "matchId": 1885168,
+  "game": "dota2",
+  "createdAt": "2026-12-24T15:56:10.182Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139810,
+      "name": "GPK Club"
+    },
+    {
+      "id": 138722,
+      "name": "Stray Club"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
