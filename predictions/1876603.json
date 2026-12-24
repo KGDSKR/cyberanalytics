@@ -1,0 +1,21 @@
+{
+  "matchId": 1876603,
+  "game": "dota2",
+  "createdAt": "2026-12-24T10:28:58.268Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139671,
+      "name": "RISE"
+    },
+    {
+      "id": 139662,
+      "name": "V"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
