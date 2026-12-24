@@ -1,0 +1,21 @@
+{
+  "matchId": 1882380,
+  "game": "cs2",
+  "createdAt": "2026-12-24T15:36:00.568Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 138880,
+      "name": "Team Aunkere"
+    },
+    {
+      "id": 137747,
+      "name": "Team Shadowkek"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
