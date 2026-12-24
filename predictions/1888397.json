@@ -1,0 +1,21 @@
+{
+  "matchId": 1888397,
+  "game": "dota2",
+  "createdAt": "2026-12-24T15:55:34.296Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139233,
+      "name": "Cooman Club"
+    },
+    {
+      "id": 138725,
+      "name": "NS Club"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
