@@ -1,0 +1,21 @@
+{
+  "matchId": 1885405,
+  "game": "cs2",
+  "createdAt": "2026-12-24T12:15:54.516Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139594,
+      "name": "LUNTIKI"
+    },
+    {
+      "id": 139245,
+      "name": "Young27"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
