@@ -1,0 +1,21 @@
+{
+  "matchId": 1885036,
+  "game": "dota2",
+  "createdAt": "2026-12-24T08:15:24.310Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139124,
+      "name": "Team Synapse"
+    },
+    {
+      "id": 139809,
+      "name": "Pandilo Brothers"
+    }
+  ],
+  "probs": [
+    44,
+    56
+  ]
+}
