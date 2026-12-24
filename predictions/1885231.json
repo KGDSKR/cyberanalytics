@@ -1,0 +1,21 @@
+{
+  "matchId": 1885231,
+  "game": "cs2",
+  "createdAt": "2026-12-24T08:06:24.582Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139500,
+      "name": "Bad Beavers"
+    },
+    {
+      "id": 139741,
+      "name": "KOMANDA"
+    }
+  ],
+  "probs": [
+    40,
+    60
+  ]
+}
