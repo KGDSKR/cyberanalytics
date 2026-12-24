@@ -1,0 +1,21 @@
+{
+  "matchId": 1882383,
+  "game": "cs2",
+  "createdAt": "2026-12-24T18:05:51.298Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139800,
+      "name": "Team chopper"
+    },
+    {
+      "id": 137745,
+      "name": "Team OverDrive"
+    }
+  ],
+  "probs": [
+    55,
+    45
+  ]
+}
