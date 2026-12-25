@@ -1,0 +1,21 @@
+{
+  "matchId": 1884276,
+  "game": "cs2",
+  "createdAt": "2026-12-25T15:05:45.956Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137289,
+      "name": "Team Nemesis"
+    },
+    {
+      "id": 139245,
+      "name": "Young27"
+    }
+  ],
+  "probs": [
+    38,
+    62
+  ]
+}
