@@ -1,0 +1,21 @@
+{
+  "matchId": 1865914,
+  "game": "cs2",
+  "createdAt": "2026-12-25T08:08:47.865Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 133900,
+      "name": "The Huns Esports"
+    },
+    {
+      "id": 139430,
+      "name": "Wept Xyloid Melancholy"
+    }
+  ],
+  "probs": [
+    53,
+    47
+  ]
+}
