@@ -1,0 +1,21 @@
+{
+  "matchId": 1876608,
+  "game": "dota2",
+  "createdAt": "2026-12-25T15:15:51.687Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 134208,
+      "name": "Kalmychata"
+    },
+    {
+      "id": 1699,
+      "name": "Natus Vincere"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
