@@ -1,0 +1,21 @@
+{
+  "matchId": 1894331,
+  "game": "dota2",
+  "createdAt": "2026-12-25T15:35:21.402Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138720,
+      "name": "Rostik999 Club"
+    },
+    {
+      "id": 138725,
+      "name": "NS Club"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
