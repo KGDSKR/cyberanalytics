@@ -1,0 +1,21 @@
+{
+  "matchId": 1885039,
+  "game": "dota2",
+  "createdAt": "2026-12-25T15:34:09.931Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139664,
+      "name": "Legends Gaming"
+    },
+    {
+      "id": 139809,
+      "name": "Pandilo Brothers"
+    }
+  ],
+  "probs": [
+    63,
+    37
+  ]
+}
