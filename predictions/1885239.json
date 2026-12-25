@@ -1,0 +1,21 @@
+{
+  "matchId": 1885239,
+  "game": "cs2",
+  "createdAt": "2026-12-25T10:45:19.560Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139500,
+      "name": "Bad Beavers"
+    },
+    {
+      "id": 137951,
+      "name": "Invicta"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
