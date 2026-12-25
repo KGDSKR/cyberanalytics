@@ -1,0 +1,21 @@
+{
+  "matchId": 1885037,
+  "game": "dota2",
+  "createdAt": "2026-12-25T11:05:25.020Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137540,
+      "name": "Spirit Academy"
+    },
+    {
+      "id": 139664,
+      "name": "Legends Gaming"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
