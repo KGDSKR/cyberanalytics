@@ -1,0 +1,21 @@
+{
+  "matchId": 1896944,
+  "game": "cs2",
+  "createdAt": "2026-12-26T08:06:46.440Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139075,
+      "name": "NoTime"
+    },
+    {
+      "id": 139824,
+      "name": "YATOROGOD"
+    }
+  ],
+  "probs": [
+    55,
+    45
+  ]
+}
