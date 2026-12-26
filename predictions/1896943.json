@@ -1,0 +1,21 @@
+{
+  "matchId": 1896943,
+  "game": "cs2",
+  "createdAt": "2026-12-26T08:07:36.135Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 136657,
+      "name": "mskLANERS"
+    },
+    {
+      "id": 139825,
+      "name": "OPGSYPQ0"
+    }
+  ],
+  "probs": [
+    48,
+    52
+  ]
+}
