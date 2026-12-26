@@ -1,0 +1,21 @@
+{
+  "matchId": 1896956,
+  "game": "cs2",
+  "createdAt": "2026-12-26T14:35:46.664Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139491,
+      "name": "Lunacy Team"
+    },
+    {
+      "id": 139828,
+      "name": "APG"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
