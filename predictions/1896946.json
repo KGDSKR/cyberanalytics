@@ -1,0 +1,21 @@
+{
+  "matchId": 1896946,
+  "game": "cs2",
+  "createdAt": "2026-12-26T08:05:09.868Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137793,
+      "name": "WeClear"
+    },
+    {
+      "id": 139827,
+      "name": "RBA"
+    }
+  ],
+  "probs": [
+    53,
+    47
+  ]
+}
