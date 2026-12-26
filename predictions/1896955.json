@@ -1,0 +1,21 @@
+{
+  "matchId": 1896955,
+  "game": "cs2",
+  "createdAt": "2026-12-26T14:35:15.072Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 136657,
+      "name": "mskLANERS"
+    },
+    {
+      "id": 127899,
+      "name": "VP.Prodigy"
+    }
+  ],
+  "probs": [
+    37,
+    63
+  ]
+}
