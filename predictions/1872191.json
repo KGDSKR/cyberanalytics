@@ -1,0 +1,21 @@
+{
+  "matchId": 1872191,
+  "game": "dota2",
+  "createdAt": "2026-12-26T07:53:24.325Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "1:1",
+  "teams": [
+    {
+      "id": 137428,
+      "name": "Cloud Rising"
+    },
+    {
+      "id": 138494,
+      "name": "Team Resilience"
+    }
+  ],
+  "probs": [
+    47,
+    53
+  ]
+}
