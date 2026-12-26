@@ -1,0 +1,21 @@
+{
+  "matchId": 1872369,
+  "game": "dota2",
+  "createdAt": "2026-12-26T14:34:45.115Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 135854,
+      "name": "Zero Tenacity"
+    },
+    {
+      "id": 137540,
+      "name": "Spirit Academy"
+    }
+  ],
+  "probs": [
+    57,
+    43
+  ]
+}
