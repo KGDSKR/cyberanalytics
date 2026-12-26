@@ -1,0 +1,21 @@
+{
+  "matchId": 1896948,
+  "game": "cs2",
+  "createdAt": "2026-12-26T09:49:06.899Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137356,
+      "name": "JUMBO TEAM"
+    },
+    {
+      "id": 133891,
+      "name": "PARTIZAN"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
