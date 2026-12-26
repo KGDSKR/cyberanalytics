@@ -1,0 +1,21 @@
+{
+  "matchId": 1884278,
+  "game": "cs2",
+  "createdAt": "2026-12-26T15:05:54.942Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 135497,
+      "name": "WW Team"
+    },
+    {
+      "id": 137289,
+      "name": "Team Nemesis"
+    }
+  ],
+  "probs": [
+    57,
+    43
+  ]
+}
