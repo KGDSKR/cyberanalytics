@@ -1,0 +1,21 @@
+{
+  "matchId": 1876614,
+  "game": "dota2",
+  "createdAt": "2026-12-26T14:16:10.187Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139340,
+      "name": "LEGION"
+    },
+    {
+      "id": 1699,
+      "name": "Natus Vincere"
+    }
+  ],
+  "probs": [
+    80,
+    20
+  ]
+}
