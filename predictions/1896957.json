@@ -1,0 +1,21 @@
+{
+  "matchId": 1896957,
+  "game": "cs2",
+  "createdAt": "2026-12-26T17:55:56.607Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 127899,
+      "name": "VP.Prodigy"
+    },
+    {
+      "id": 139828,
+      "name": "APG"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
