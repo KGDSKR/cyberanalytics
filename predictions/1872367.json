@@ -1,0 +1,21 @@
+{
+  "matchId": 1872367,
+  "game": "dota2",
+  "createdAt": "2026-12-26T08:14:39.758Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 139664,
+      "name": "Legends Gaming"
+    },
+    {
+      "id": 129880,
+      "name": "Monaspa"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
