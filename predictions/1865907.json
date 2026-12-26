@@ -1,0 +1,21 @@
+{
+  "matchId": 1865907,
+  "game": "cs2",
+  "createdAt": "2026-12-26T02:03:42.832Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 126439,
+      "name": "Lynn Vision"
+    },
+    {
+      "id": 137763,
+      "name": "Morningstar"
+    }
+  ],
+  "probs": [
+    68,
+    32
+  ]
+}
