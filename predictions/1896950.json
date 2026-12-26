@@ -1,0 +1,21 @@
+{
+  "matchId": 1896950,
+  "game": "cs2",
+  "createdAt": "2026-12-26T09:37:15.420Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139831,
+      "name": "RCSF x crazytime"
+    },
+    {
+      "id": 139832,
+      "name": "Nightmare Esports"
+    }
+  ],
+  "probs": [
+    50,
+    50
+  ]
+}
