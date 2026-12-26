@@ -1,0 +1,21 @@
+{
+  "matchId": 1865908,
+  "game": "cs2",
+  "createdAt": "2026-12-26T08:13:59.515Z",
+  "statusAtPrediction": "live",
+  "scoreAtPrediction": "0:0",
+  "teams": [
+    {
+      "id": 137523,
+      "name": "DQZS"
+    },
+    {
+      "id": 137155,
+      "name": "Kaleido Gaming"
+    }
+  ],
+  "probs": [
+    34,
+    66
+  ]
+}
