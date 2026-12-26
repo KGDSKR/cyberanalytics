@@ -1,0 +1,21 @@
+{
+  "matchId": 1865916,
+  "game": "cs2",
+  "createdAt": "2026-12-26T08:57:06.390Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139737,
+      "name": "Beast Gaming"
+    },
+    {
+      "id": 133900,
+      "name": "The Huns Esports"
+    }
+  ],
+  "probs": [
+    35,
+    65
+  ]
+}
