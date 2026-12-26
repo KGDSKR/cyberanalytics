@@ -1,0 +1,21 @@
+{
+  "matchId": 1896951,
+  "game": "cs2",
+  "createdAt": "2026-12-26T11:16:04.295Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139831,
+      "name": "RCSF x crazytime"
+    },
+    {
+      "id": 139828,
+      "name": "APG"
+    }
+  ],
+  "probs": [
+    50,
+    50
+  ]
+}
