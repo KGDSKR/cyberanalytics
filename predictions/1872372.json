@@ -1,0 +1,21 @@
+{
+  "matchId": 1872372,
+  "game": "dota2",
+  "createdAt": "2026-12-27T17:16:02.532Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137540,
+      "name": "Spirit Academy"
+    },
+    {
+      "id": 139808,
+      "name": "ggsel"
+    }
+  ],
+  "probs": [
+    75,
+    25
+  ]
+}
