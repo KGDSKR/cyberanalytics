@@ -1,0 +1,21 @@
+{
+  "matchId": 1865909,
+  "game": "cs2",
+  "createdAt": "2026-12-27T02:03:32.974Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 137763,
+      "name": "Morningstar"
+    },
+    {
+      "id": 137155,
+      "name": "Kaleido Gaming"
+    }
+  ],
+  "probs": [
+    58,
+    42
+  ]
+}
