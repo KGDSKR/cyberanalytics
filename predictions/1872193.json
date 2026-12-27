@@ -1,0 +1,21 @@
+{
+  "matchId": 1872193,
+  "game": "dota2",
+  "createdAt": "2026-12-27T08:08:53.835Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 128329,
+      "name": "Xtreme Gaming"
+    },
+    {
+      "id": 136140,
+      "name": "Team Tidebound"
+    }
+  ],
+  "probs": [
+    67,
+    33
+  ]
+}
