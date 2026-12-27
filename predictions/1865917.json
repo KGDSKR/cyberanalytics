@@ -1,0 +1,21 @@
+{
+  "matchId": 1865917,
+  "game": "cs2",
+  "createdAt": "2026-12-27T04:04:54.521Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139430,
+      "name": "Wept Xyloid Melancholy"
+    },
+    {
+      "id": 139737,
+      "name": "Beast Gaming"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
