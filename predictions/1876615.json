@@ -1,0 +1,21 @@
+{
+  "matchId": 1876615,
+  "game": "dota2",
+  "createdAt": "2026-12-27T15:46:01.242Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139340,
+      "name": "LEGION"
+    },
+    {
+      "id": 1931,
+      "name": "Yellow Submarine"
+    }
+  ],
+  "probs": [
+    65,
+    35
+  ]
+}
