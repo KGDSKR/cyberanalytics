@@ -1,0 +1,21 @@
+{
+  "matchId": 1896213,
+  "game": "dota2",
+  "createdAt": "2026-12-27T14:36:06.863Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139809,
+      "name": "Pandilo Brothers"
+    },
+    {
+      "id": 139663,
+      "name": "Troll Division"
+    }
+  ],
+  "probs": [
+    37,
+    63
+  ]
+}
