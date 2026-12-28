@@ -1,0 +1,21 @@
+{
+  "matchId": 1885235,
+  "game": "cs2",
+  "createdAt": "2026-12-28T08:08:51.364Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139741,
+      "name": "KOMANDA"
+    },
+    {
+      "id": 138685,
+      "name": "Esport Academy Copenhagen"
+    }
+  ],
+  "probs": [
+    64,
+    36
+  ]
+}
