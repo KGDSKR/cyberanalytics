@@ -1,0 +1,21 @@
+{
+  "matchId": 1865899,
+  "game": "cs2",
+  "createdAt": "2026-12-28T02:04:09.036Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138284,
+      "name": "5star"
+    },
+    {
+      "id": 137763,
+      "name": "Morningstar"
+    }
+  ],
+  "probs": [
+    42,
+    58
+  ]
+}
