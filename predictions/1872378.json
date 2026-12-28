@@ -1,0 +1,21 @@
+{
+  "matchId": 1872378,
+  "game": "dota2",
+  "createdAt": "2026-12-28T08:11:41.413Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139664,
+      "name": "Legends Gaming"
+    },
+    {
+      "id": 139808,
+      "name": "ggsel"
+    }
+  ],
+  "probs": [
+    62,
+    38
+  ]
+}
