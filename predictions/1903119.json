@@ -1,0 +1,21 @@
+{
+  "matchId": 1903119,
+  "game": "cs2",
+  "createdAt": "2026-12-29T10:35:03.942Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 138678,
+      "name": "Prestige Academy"
+    },
+    {
+      "id": 139500,
+      "name": "Bad Beavers"
+    }
+  ],
+  "probs": [
+    28,
+    72
+  ]
+}
