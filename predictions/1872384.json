@@ -1,0 +1,21 @@
+{
+  "matchId": 1872384,
+  "game": "dota2",
+  "createdAt": "2026-12-29T15:13:52.012Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 1931,
+      "name": "Yellow Submarine"
+    },
+    {
+      "id": 135854,
+      "name": "Zero Tenacity"
+    }
+  ],
+  "probs": [
+    43,
+    57
+  ]
+}
