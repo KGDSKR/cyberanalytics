@@ -1,0 +1,21 @@
+{
+  "matchId": 1903125,
+  "game": "cs2",
+  "createdAt": "2026-12-30T15:34:24.290Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139218,
+      "name": "OldMix"
+    },
+    {
+      "id": 139314,
+      "name": "TheChampionGG"
+    }
+  ],
+  "probs": [
+    60,
+    40
+  ]
+}
