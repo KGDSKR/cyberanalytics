@@ -1,0 +1,21 @@
+{
+  "matchId": 1903121,
+  "game": "cs2",
+  "createdAt": "2026-12-30T08:04:31.951Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139844,
+      "name": "TOOBISIE"
+    },
+    {
+      "id": 139738,
+      "name": "BALU TEAM"
+    }
+  ],
+  "probs": [
+    45,
+    55
+  ]
+}
