@@ -1,0 +1,21 @@
+{
+  "matchId": 1903124,
+  "game": "cs2",
+  "createdAt": "2026-12-30T13:03:39.769Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 139843,
+      "name": "South Park"
+    },
+    {
+      "id": 139249,
+      "name": "WIMOK"
+    }
+  ],
+  "probs": [
+    56,
+    44
+  ]
+}
