@@ -1,0 +1,21 @@
+{
+  "matchId": 1865902,
+  "game": "cs2",
+  "createdAt": "2026-12-30T02:03:37.602Z",
+  "statusAtPrediction": "upcoming",
+  "scoreAtPrediction": null,
+  "teams": [
+    {
+      "id": 126439,
+      "name": "Lynn Vision"
+    },
+    {
+      "id": 139430,
+      "name": "Wept Xyloid Melancholy"
+    }
+  ],
+  "probs": [
+    72,
+    28
+  ]
+}
